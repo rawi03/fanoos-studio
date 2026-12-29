@@ -1,0 +1,8 @@
+#const DUR = 12.15, CAPY = 1410;
+0-5 | قال النبي صلى الله عليه وسلم | The Prophet, peace be upon him, said
+6-7 | لمّا سُئل | when he was asked:
+8-13 | بمَ تكون براءةُ القلب من الرياء | How is the heart cleared of showing off?
+14-15 | قال قل | He said: Say:
+16-22 | اللهم إني أعوذ بك أن أشرك بك | O Allah, I seek refuge in You from associating with You
+23-24 | وأنا أعلم | knowingly,
+25-28 | وأستغفرك لما لا أعلم | and I ask Your forgiveness for what I do not know.
