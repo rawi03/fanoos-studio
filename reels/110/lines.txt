@@ -1,0 +1,56 @@
+#const DUR = 103.5, CAPY = 1410;
+0-2 | فِرّوا إلى الله | Flee to Allah.
+3-9 | في الرزق مثلًا يقول الله سبحانه وتعالى | About provision, for example, Allah says:
+10-15 | هُوَ الَّذِي جَعَلَ لَكُمُ الْأَرْضَ ذَلُولًا | He made the earth easy for you,
+16 | فَامْشُواْ | so walk.
+17-18 | يُسمّى مشيًا | It is called walking.
+19-22 | في الآية الأخرى قال | In the other verse He said:
+23-25 | فَإِذَا قُضِيَتِ الصَّلَوٰةُ | When the prayer is finished,
+26 | فَانتَشِرُواْ | spread out,
+27-29 | فَانتَشِرُواْ فِي الْأَرْضِ | spread out through the land
+- | وَابْتَغُواْ@14.9-15.35 مِن@15.35-15.6 فَضْلِ@15.6-15.8 اللَّهِ@15.8-16.0 | and seek the bounty of Allah.
+33-35 | انتشارٌ بعد الصلاة | Spreading out after the prayer,
+36-41 | بعد أن يطلع الناس من المسجد | once people leave the mosque.
+42-43 | هذا انتشار | That is spreading out.
+44-46 | في العبادات والطاعات | But in worship and obedience,
+47-51 | ماذا قال الله سبحانه وتعالى | what did Allah say?
+52-55 | فَاسْعَوْاْ إِلَىٰ ذِكْرِ اللَّهِ | Hasten to the remembrance of Allah.
+56-59 | فالسعي أشدُّ من المشي | Hastening is stronger than walking.
+60-64 | وأيضًا يقول الله سبحانه وتعالى | And Allah also says,
+65-67 | في الطاعات قال | about good deeds, He said:
+68-70 | وَسَارِعُواْ إِلَىٰ مَغْفِرَةٍ | Hurry to forgiveness.
+71 | مسارعة | Hurrying.
+72-75 | ويقول الله جلَّ وعلا | And Allah says:
+76-80 | سَابِقُواْ إِلَىٰ مَغْفِرَةٍ مِّن رَّبِّكُمْ | Race one another to forgiveness from your Lord.
+81 | مسابقة | Racing.
+82-87 | طيب وش الفرق بين المسارعة والمسابقة | So what is the difference between the two?
+88-91 | لماذا هنا قال مسارعة | Why did He say hurrying here,
+92-95 | ولماذا قال هنا مسارعة | why did He say hurrying here,
+96-97 | وهنا مسابقة | and racing there,
+98-99 | وهنا مسارعة | and hurrying here?
+100-105 | قال المفسّرون من اللطائف الجميلة تذكّروها | A beautiful point from the scholars, remember it:
+106-111 | أن الإنسان قد يكون في بيئة | a person may be in a place
+112-116 | يوجد من يسابقه إلى الله | where others race him to Allah,
+117 | فيسابق | so he races.
+118-122 | لأن المسابقة يلزم أن يكون | Because a race needs
+123-125 | هناك طرفٌ آخر | someone else in it.
+126-131 | أما المسارعة قد تكون في بيئة | But hurrying may be in a place
+132-139 | ليس فيها إلا أنت من يسارع إلى الله | where you alone are hurrying to Allah.
+140-146 | فسارع إذن أنت إما مسارعٌ أو مسابق | So hurry: you are either hurrying or racing
+147-150 | إلى الله سبحانه وتعالى | to Allah, glorified and exalted.
+151-153 | أما بالعلاقة بالله | As for your bond with Allah,
+154-158 | ماذا قال الله سبحانه وتعالى | what did Allah say?
+159-161 | فَفِرُّواْ إِلَى اللَّهِ | So flee to Allah.
+162-165 | فرار والفرار ما هو | Fleeing. And what is fleeing?
+166-170 | الفرار هو ما يخرج فيه | Fleeing is what brings out
+171-174 | الطاقة الكاملة عند الإنسان | the full energy of a person.
+175-178 | لو آتي الآن بمسابقة | If I set up a race now
+179-184 | وأجعل الناس يتسابقون على أكبر جائزة | and people compete for the biggest prize,
+185-188 | لا تخرج الطاقة الكاملة | their full energy does not come out.
+189-193 | لكن لو جعلتُ أسدًا يلحقك | But if I set a lion after you,
+194-196 | تخرج الطاقة الكاملة | the full energy comes out.
+197-202 | يأتيك جدارٌ طويل وتقفز هذا الجدار | A high wall comes, and you jump that wall,
+203-208 | وتتساءل كيف استطعت تقفز هذا الجدار | and wonder: how did I jump this wall?
+209-211 | هذه الطاقة الكاملة | That is full energy.
+212-213 | هذا الفرار | That is fleeing.
+214-216 | فَفِرُّواْ إِلَى اللَّهِ | So flee to Allah.
