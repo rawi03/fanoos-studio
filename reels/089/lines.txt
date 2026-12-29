@@ -1,4 +1,4 @@
-#const DUR = 41.1, CAPY = 1410;
+#const DUR = 38.4, CAPY = 1410;
 0-3 | لو كُشِف لك الغيبُ | If the unseen were opened to you,
 4-9 | لما اخترتَ إلا ما اختاره الله | you would choose only what Allah chose.
 10-14 | فالمؤمنُ مسلمٌ ومستسلمٌ ومذعنٌ ومنكسرٌ | So a believer yields, accepts, and is humbled
