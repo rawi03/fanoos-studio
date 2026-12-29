@@ -1,0 +1,72 @@
+#const DUR = 129.2, CAPY = 1410;
+0-4 | عندي في البيت سبحان الله | In my house, glory be to Allah,
+5-6 | زي النَّفرة | there was a kind of aversion.
+7-8 | زي النَّفرة | A kind of aversion.
+9-14 | أحيانًا أدخل أحس فيه زي الضيقة | Sometimes I walk in and feel a tightness.
+15-17 | الزوجة نفس الفكرة | My wife felt the same.
+18-20 | نبغى نغيّر البيت | "We want to change the house",
+21-24 | بدأ يُدار في البيت | that talk started at home.
+25-29 | نبغى نغيّر البيت إيش رأيك | "Let us change the house, what do you think?
+30-33 | إذا خلّصنا أقساط البيت | Once the house is paid off,
+34-37 | نبيعه ونشتري بيت ثاني | we sell it and buy another."
+38-42 | حسّيت الوضع ما هو بطبيعي | I felt this was not normal.
+43-44 | سبحان الله | Glory be to Allah.
+45-51 | بدأت أقرأ سورة البقرة كاملة كل يوم | I began to read all of Surah Al-Baqarah every day.
+52-56 | والله على ما أقول شهيد | Allah is witness to what I say.
+57-61 | وزوجتي بدأت تقرأ سورة البقرة | My wife began to read it too.
+62-65 | بنتي كانت ذاك الوقت | My daughter at the time
+66-68 | في أول ثانوية | was in secondary school;
+72-75 | بدأت تقرأ سورة البقرة | she began to read it as well.
+76-79 | وبدأت أقرأ سورة البقرة | And I kept reading Surah Al-Baqarah
+80-83 | وأنفث في عُلَبٍ عندي | and blowing lightly over containers of water,
+84-89 | وأحطّ فيه رشّاش وأرشّ على الأبواب | putting it in a sprayer and spraying the doors.
+90-94 | الشاهد أني استمريت ١٥ يوم | The point is, I kept on for 15 days.
+95-97 | ثم حضرنا لقاء | Then we attended a gathering
+100-103 | كان فيه بعض المشايخ | with some of the sheikhs.
+106-107 | فسبحان الله | And, glory be to Allah,
+108-110 | دقّ عليّ الشيخ | one sheikh phoned me
+113-116 | وقال يا أبو هادي | and said: Abu Hadi,
+117-118 | بروّعك لكن | I will frighten you, but
+- | والله@48.32-48.5 إني@48.5-48.7 رأيت@48.7-49.0 فيك@49.0-49.2 رؤية@49.2-49.45 | by Allah, I saw a dream about you.
+123-128 | رأيتك نازلًا على باب أحد بيوتك | I saw you at the door of one of your houses,
+129-135 | يا بيت أمك الذي في حي الروضة | either your mother's house,
+136-137 | ولا بيتك | or your own.
+138-141 | وأنت مشمّر وعلى الباب | You had rolled up your sleeves, at the door,
+142-145 | وخرج من بيتك قدّامك | and out of your house, in front of you
+146-148 | ومن بين رجليك | and between your feet,
+149-150 | قرود وفيران | came monkeys and mice.
+151-153 | بعضها يخرج ميّت | Some came out dead,
+154-157 | وبعضها يخرج وينطلق بسرعة | some came out and ran off fast,
+158-160 | وبعضها مريض يترنّح | and some were sick and staggering.
+161-163 | وهذا اللي شفته | That is what I saw.
+164-168 | أنا والله ما خذيت بها | By Allah, I did not take it seriously.
+169-175 | يوم حضرنا لو كان فيه مفسّرين رؤى | At the gathering there were dream interpreters.
+181-183 | يوم خلّصنا العشاء | When we finished dinner,
+184-189 | قال اللي عنده رؤية رأى رؤية | he said: whoever has seen a dream, tell it.
+190-194 | ما جا في بالي شيء | Nothing came to my mind,
+195-197 | وأذكر رؤية الشيخ | then I remembered the sheikh's dream.
+199-204 | توّه قالها لي وأنا جاي من | He had just told me, on my way there.
+206-207 | قلت لهم | I told them.
+208-210 | التفت عليّ الشيخ | The sheikh turned to me,
+215-217 | التفت عليّ كذا | turned to me like this,
+218-223 | وقال هل أنت تقرأ سورة البقرة؟ | and said: Do you read Surah Al-Baqarah?
+224-226 | والله أني تروّعت | By Allah, I was startled.
+- | قلت@97.4-98.1 إي@98.1-98.2 والله@98.2-98.4 لي@98.4-98.6 ١٥@98.6-98.75 يوم@98.75-99.2 أقرأها@99.2-99.5 | I said: Yes, by Allah, for 15 days.
+233-236 | قال ما شاء الله | He said: What Allah wills.
+237-242 | كان عندك في بيتك شياطين وجنّ | There were devils and jinn in your house,
+243-245 | وبقراءة سورة البقرة | and by the reading of Surah Al-Baqarah
+246-249 | الله أخرجهم من البيت | Allah drove them out of the house.
+250-252 | والذي مقتول مقتول | The one killed is killed,
+253-255 | ما عاد بيرجع | he will not come back;
+256-258 | واللي مريض بيُقتل | the sick one will die;
+259-260 | واللي راح | and for the one that left,
+261-263 | كرّر سورة البقرة | repeat Surah Al-Baqarah
+264-266 | علشان ما يعود | so that he does not return.
+267-273 | فلذلك الله الله في قراءة سورة البقرة | So hold on to reading Surah Al-Baqarah.
+274-278 | من وجد نَفرةً في البيت | Whoever finds aversion at home,
+279-285 | أو ضيقًا أو مشاكل بينه وبين أهله | or tightness, or problems with his family,
+286-289 | أنه يقرأ سورة البقرة | let him read Surah Al-Baqarah,
+290-294 | فإنها تطرد الشياطين من البيوت | for it drives the devils out of homes.
+295-298 | وهذه حصلت لي شخصيًا | This happened to me personally.
+299-303 | وأسأل الله أن يحمينا وإياكم | I ask Allah to protect us and you
+304-306 | وأن يحفظنا وإياكم | and to keep us and you safe.
