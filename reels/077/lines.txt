@@ -1,0 +1,33 @@
+#const DUR = 53.0, CAPY = 1410;
+0-3 | طالبٌ يتخرّج بهذه العقلية | A student who graduates with this mind,
+4-6 | حرٌّ في عقله | free in his thinking,
+7-9 | لا يخضعُ لأحد | bows to no one,
+10-12 | لا يسلّمُ لأحد | hands his mind to no one.
+13-15 | يحترم الناس ويقدّرهم | He respects people and values them,
+16-19 | لكنه لا يسلّم لأحد | yet accepts no one's word
+20-24 | إلا إذا كان معه دليل | unless it comes with proof.
+25-28 | ما رأيك بهذا العقل؟ | What do you think of such a mind?
+29-30 | كيف سيكون؟ | What would it become?
+31-34 | هذا على المستوى العقلي | That is the mind.
+35-38 | تعال على المستوى النفسي | Now look at the soul:
+39-42 | يكون صلبًا في نفسه | solid within,
+43-46 | يكون مطمئنًا في نفسه | at peace within,
+47-48 | ثابتَ الجأش | steady of heart.
+49 | لماذا؟ | Why?
+50-54 | لأن الله عز وجل يأمره | Because Allah commands him
+55-58 | بألا يخشى إلا الله | to fear none but Allah.
+59-64 | يأمر الإنسان ألا يخشى إلا الله | He tells man to fear none but Him,
+65-69 | يأمره بألا يرجو إلا الله | and to hope in none but Him.
+70-76 | الناس عندهم خيرات، لكن لا أتعلق بها | People have wealth, but I do not cling to it.
+77-83 | الناس عندهم قدرات، لكن لا أخشى منها | People have power, but I do not fear it.
+84-88 | إذا جاءتني مصيبة لا أجزع | If hardship comes, I do not fall apart.
+89-94 | إذا جاءني خير لا أطمع وأمنع | If good comes, I do not grab and withhold.
+95-100 | هكذا طبيعة النفس الإنسانية في القرآن | This is the human soul in the Quran.
+101-102 | يورثك الشجاعة | It gives you courage.
+103-106 | التوحيد يورث الإنسان الشجاعة | Tawhid gives a person courage,
+107-110 | والشرك يورث الإنسان المذلة | and shirk gives him humiliation.
+111-116 | في آيةٍ عجيبة تشرح هذه الصورة | A striking ayah explains this.
+117-120 | الله عز وجل يقول | Allah says:
+121-126 | سَنُلْقِي فِي قُلُوبِ الَّذِينَ كَفَرُواْ الرُّعْبَ | "We will cast fear into the hearts of the deniers..."
+127 | ليش؟ | Why?
+128-130 | بِمَا أَشْرَكُواْ بِاللَّهِ | "...because they joined others with Allah."
