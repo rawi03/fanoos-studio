@@ -41,7 +41,7 @@ jobs:
       - name: save to its numbered folder
         run: |
           put() { BR=$1; SRC=$2; DST=$3; U="https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git"
-            for t in $(seq 1 25); do rm -rf /tmp/o; if git ls-remote --exit-code "$U" "refs/heads/$BR" >/dev/null; then git clone -q --depth 1 --filter=blob:none --no-checkout -b $BR "$U" /tmp/o; cd /tmp/o; git sparse-checkout set --no-cone "/$DST/*"; git checkout -q $BR; else mkdir /tmp/o; cd /tmp/o; git init -q; git checkout -q -b $BR; git remote add origin "$U"; fi
+            for t in $(seq 1 40); do cd /; rm -rf /tmp/o; if git ls-remote --exit-code "$U" "refs/heads/$BR" >/dev/null; then git clone -q --depth 1 --filter=blob:none --no-checkout -b $BR "$U" /tmp/o; cd /tmp/o; git sparse-checkout set --no-cone "/$DST/*"; git checkout -q $BR; else mkdir /tmp/o; cd /tmp/o; git init -q; git checkout -q -b $BR; git remote add origin "$U"; fi
               mkdir -p "$DST"; cp $SRC/* "$DST/"; git add --sparse -A "$DST"; git -c user.name=fanoos-bot -c user.email=bot@users.noreply.github.com commit -qm "$REEL" || return 0
               git push -q origin $BR && return 0; sleep $(( RANDOM % 12 + 2 )); done; return 1; }
           put videos /tmp/v "$REEL" && put checks /tmp/k checks
