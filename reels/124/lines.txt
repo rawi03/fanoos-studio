@@ -1,0 +1,8 @@
+#const DUR = 22.4, CAPY = 1440;
+0-6 | قال رسول الله صلى الله عليه وسلم | The Messenger of Allah, peace be upon him, said
+7-9 | في حجة الوداع | in the Farewell Pilgrimage:
+10-12 | ألا أخبركم بالمؤمن؟ | Shall I tell you who the believer is?
+13-18 | مَن أمِنه الناس على أموالهم وأنفسهم | The one people trust with their wealth and their lives.
+19-25 | والمسلم مَن سلِم الناس مِن لسانه ويده | The Muslim: people are safe from his tongue and hand.
+26-32 | والمجاهد مَن جاهد نفسه في طاعة الله | The mujahid: he strives with himself to obey Allah.
+33-37 | والمهاجر مَن هجر الخطايا والذنوب | The muhajir: he leaves mistakes and sins behind.
