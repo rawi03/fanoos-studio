@@ -1,0 +1,10 @@
+#const DUR = 20.3, CAPY = 1410;
+0-6 | قال رسول الله صلى الله عليه وسلم | The Messenger of Allah, peace be upon him, said:
+7-10 | إن عامّةَ عذاب القبر | Most of the punishment of the grave
+11-12 | من البول | is because of urine.
+13-15 | عامّة عذاب القبر | Most of it.
+16-20 | أغلب اللي بيُعذَّبون في قبرهم | Most of those who suffer it
+21-23 | وهم ناسٌ صالحين | may even be good people,
+24-28 | لكن للأسف ما كانوا ينضبطون | but sadly they were not careful
+29-33 | في هذه المسألة من البول | in this matter of urine.
+34-39 | إن عامّة عذاب القبر من البول | Most of the punishment of the grave is from it.
