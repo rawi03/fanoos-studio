@@ -1,0 +1,17 @@
+#const DUR = 41.1, CAPY = 1410;
+0-3 | لو كُشِف لك الغيبُ | If the unseen were opened to you,
+4-9 | لما اخترتَ إلا ما اختاره الله | you would choose only what Allah chose.
+10-14 | فالمؤمنُ مسلمٌ ومستسلمٌ ومذعنٌ ومنكسرٌ | So a believer yields, accepts, and is humbled
+15-17 | لله سبحانه وتعالى | before Allah, glorified and exalted.
+18-23 | هذا الاستقرارُ لا يأتي إلا بالتوحيد | This steadiness comes only through tawhid,
+24-28 | وأن يربطَ الإنسانُ قلبَه بالله | and tying one's heart to Allah.
+29-33 | فلا يخافُ إلا من الله | He fears none but Allah,
+34-37 | ولا يرجو إلا الله | hopes in none but Allah,
+38-42 | ولا يعلّقُ قلبَه إلا بالله | and hangs his heart on none but Allah.
+43-48 | حتى البشر لا يخافُ من البشر | Even people: he does not fear people,
+49-51 | مهما علا شأنُهم | however high they stand.
+52-55 | لأن أكبرَ ما يمكن | For the very most
+56-59 | أن يعمله فيك البشر | that people can do to you
+60-64 | هو تنفيذُ إرادةِ الله فيك | is carry out what Allah willed for you.
+65-71 | أكبرُ ما يمكن أن يعمله فيك البشر | The very most people can do to you
+72-76 | هو تنفيذُ إرادةِ الله فيك | is carry out what Allah willed for you.
