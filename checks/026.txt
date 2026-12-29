@@ -1,7 +1,7 @@
 frames 2424 expected 2424
 jumps []
 still_for_2s_at []
-dark 78.3
+dark 80.0
 audio_match 0.99999
 length 42.9
-render_s 380 size 34057168
+render_s 391 size 35346009
