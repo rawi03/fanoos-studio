@@ -1,5 +1,5 @@
 #const DUR = 30.6, CAPY = 1450;
-1-4 | يا دنيا، أين أنهارُكِ؟ | O world, where are your rivers?
+0-4 | ويقول: يا دنيا، أين أنهارُكِ؟ | He says: O world, where are your rivers?
 5-6 | أين أشجارُكِ؟ | Where are your trees?
 7-8 | أين بحارُكِ؟ | Where are your seas?
 9-10 | أين قصورُكِ؟ | Where are your palaces?
@@ -7,3 +7,7 @@
 13-14 | أين الملوك؟ | Where are the kings?
 15-17 | أين أبناءُ الملوك؟ | Where are the sons of kings?
 18-19 | أين الجبابرة؟ | Where are the tyrants?
+- | أين@18.70-19.30 أبناءُ@19.40-19.95 الجبابرة؟@20.00-20.95 | Where are the sons of tyrants?
+- | أين@21.20-22.10 الذين@22.20-22.85 عاشوا@22.90-23.75 في@23.80-24.05 خيري@24.10-24.80 | Where are those who lived in My bounty
+- | وعبدوا@25.00-26.00 غيري؟@26.10-27.00 | and worshipped others?
+- | «لِّمَنِ@27.20-27.90 الْمُلْكُ@28.00-28.65 الْيَوْمَ»؟@28.70-29.50 | To whom does the kingdom belong today?
