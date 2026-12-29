@@ -1,0 +1,8 @@
+#const DUR = 14.6, CAPY = 1410;
+0-4 | ثم إن الرغبةَ في الزواج | The wish for marriage,
+5-6 | والأبوّةِ والأمومة | for being a father, a mother,
+7-10 | دلالةٌ على سلامةِ الفطرة | shows a sound, healthy nature.
+11-13 | وليست أمرًا معيبًا | It is nothing to be ashamed of,
+14-15 | أو سخيفًا | nothing silly.
+16-19 | بل بالعكس، مهمٌّ جدًّا | Quite the opposite: it matters a lot,
+20-25 | وسطَ هذا الذي نحن فيه الآن | in the middle of all we live in now.
