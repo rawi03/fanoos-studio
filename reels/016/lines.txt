@@ -1,0 +1,20 @@
+#const DUR = 35.9, CAPY = 1420;
+0-5 | الملائكة هتفضل تستغفر لك كل يوم | Angels keep asking forgiveness for you every day
+6-8 | لحد يوم القيامة | until the Day of Judgment,
+9-13 | لو قلت ذكر واحد بس | if you say just one dhikr.
+14-15 | إنت متخيّل؟ | Can you imagine?
+16-20 | بس قبل ما أقول لك | But before I tell you,
+21-23 | عايزك تعرّف غيرك | I want you to tell others,
+24-27 | فالملائكة تستغفر لهم بسببك | so angels ask forgiveness for them because of you.
+28-33 | عن ابن مسعود رضي الله عنه | From Ibn Mas'ud, may Allah be pleased with him:
+34-36 | قال: من قال | whoever says
+37-38 | سبحان الله | Glory be to Allah,
+39-40 | والحمد لله | praise be to Allah,
+41-44 | ولا إله إلا الله | there is no god but Allah,
+45-46 | والله أكبر | Allah is the greatest,
+47-48 | وتبارك الله | and blessed is Allah,
+50-52 | إلا أخذها ملَك | an angel takes them,
+53-58 | وفي روايةٍ أخرى: قبض عليها ملَك | in another narration: an angel holds them,
+59-65 | فلا يمرّ بهنّ على جمعٍ من الملائكة | and never passes a gathering of angels with them
+66-68 | إلا استغفروا لقائلها | but they ask forgiveness for the one who said them
+69-70 | حتى يلقى… | until he meets…
