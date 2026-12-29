@@ -1,0 +1,10 @@
+#const DUR = 18.7, CAPY = 1420;
+0-2 | كنتَ تزعم حبّي | You used to claim that you love Me,
+3-5 | فلِمَ هجرتَ كتابي؟ | so why did you abandon My Book?
+6-9 | أما تأمّلتَ ما فيه | Have you not pondered what it holds
+10-12 | من لذيذِ خطابي؟ | of My sweet address to you?
+13-19 | وقال عثمان بن عفّان رضي الله عنه | And Uthman ibn Affan, may Allah be pleased with him, said:
+20-22 | لو طهُرت قلوبُنا | If our hearts were pure,
+23-27 | لما شبعت من كلام الله | they would never have enough of the words of Allah.
+28-33 | وكيف يشبع المحبّ من كلام محبوبه | How can one who loves have enough of his beloved's words,
+34-36 | وهو غايةُ مطلوبه | when they are all he seeks?
