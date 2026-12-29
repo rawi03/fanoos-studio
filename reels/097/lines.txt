@@ -1,0 +1,19 @@
+#const DUR = 33.3, CAPY = 1450;
+0-2 | كبِرت ورِجلك شالتك | You grew up, and your legs carried you.
+3-4 | فعملت إيه؟ | And what did you do?
+5 | فعصيته | You disobeyed Him.
+6-7 | فعمل إيه؟ | And what did He do?
+8-11 | ففضل اللي يُحسن إليك | He stayed good to you.
+12-14 | فإنت عملت إيه؟ | And what did you do?
+15-16 | فعصيته تاني | You disobeyed Him again.
+17-18 | فعمل إيه؟ | And what did He do?
+19-22 | ففضل اللي يُحسن إليك | He stayed good to you.
+23-26 | فين ده بيُحسن إليك؟ | Where is this goodness?
+27-30 | بُص يا ابني بجسمك | Look, my son, at your body.
+31-35 | بُص في أعضائك وسلامة أعضائك | Look at your limbs, sound and whole.
+36-42 | بُص في النَّفَس اللي بتاخده بسهولة ده | Look at the breath you take so easily.
+43-45 | بُص بستره الجميل | Look at how gently He covers you:
+46-49 | إنك قاعد هنا دلوقتي | you are sitting here right now
+50-55 | ومحدّش يعرف من اللي حواليك بلاويك | and no one around you knows your faults.
+56-59 | ألا هو محسنٌ إليك | He is truly good to you.
+60-65 | وبعد كده تقوم تروح تعصي تاني؟ | And after that you go and disobey again?
