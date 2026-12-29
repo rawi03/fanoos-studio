@@ -1,0 +1,18 @@
+#const DUR = 48.3, CAPY = 1420;
+0-1 | كيف تجرؤ؟ | How dare you?
+2-3 | كيف تجرؤ؟ | How dare you?
+4-6 | وقد سمعتَ الأذان؟ | When you have heard the adhan?
+7-9 | تعرف شو يعني؟ | Do you know what it means
+- | إنك@9.36-10.5 تسمع@10.5-10.84 الأذان؟@10.84-11.16 | that you hear the adhan?
+14-18 | يعني الله يمدّ يده إليك | It means Allah extends His hand to you,
+19-20 | يا بسّام | O Bassam.
+21-22 | هذه يدي | "This is My hand.
+23-24 | الله أكبر | Allah is the greatest.
+25-32 | أنا هنا، أنا أكبر من أي شيءٍ حولك | I am here, I am greater than anything around you,
+33-34 | يا بسّام | O Bassam.
+35-39 | صافحني، ضع يدك في يدي | Take My hand, put your hand in Mine."
+41-42 | الله أكبر | Allah is the greatest.
+46-49 | اليدُ ممدودةٌ من الله | The hand is extended from Allah,
+50-52 | ما تزال ممدودة | it is still extended.
+53-54 | الأذان تسمعه | You hear the adhan:
+55-57 | حيَّ على الفلاح | Come to success!
