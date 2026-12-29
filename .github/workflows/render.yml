@@ -19,7 +19,7 @@ jobs:
   reel:
     needs: list
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300
     strategy:
       fail-fast: false
       max-parallel: 18
@@ -32,7 +32,7 @@ jobs:
       - name: render the picture (no audio here)
         env: { REEL: '${{ matrix.reel }}' }
         run: |
-          D="$PWD/reels/$REEL"; sh style/glow-line/tools/build.sh "$D"; S=$(date +%s)
+          D="$PWD/reels/$REEL"; [ -f "$D/film.js" ] || sh style/glow-line/tools/build.sh "$D"; S=$(date +%s)
           cd ~/lemo-opuscar && node core/render/video.mjs "$D" --fps 60 --workers "$(nproc)" --size 1080x1920 --out "$D/raw.mp4"
           echo "$REEL $(nproc) cores $(( $(date +%s)-S )) s $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/raw.mp4")" > /tmp/time.txt; cat /tmp/time.txt; cp "$D/raw.mp4" /tmp/raw.mp4
       - name: hand the silent picture back on its own branch
