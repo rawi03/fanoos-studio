@@ -1,7 +1,7 @@
 #const DUR = 48.3, CAPY = 1420;
-0-1 | كيف تجرؤ؟ | How dare you?
+- | كيف@1.15-2.1 تجرؤ؟@2.1-2.6 | How dare you?
 2-3 | كيف تجرؤ؟ | How dare you?
-4-6 | وقد سمعتَ الأذان؟ | When you have heard the adhan?
+- | وقد@6.7-6.95 سمعتَ@6.95-7.52 الأذان@7.52-8.0 | when you have heard the adhan.
 7-9 | تعرف شو يعني؟ | Do you know what it means
 - | إنك@9.36-10.5 تسمع@10.5-10.84 الأذان؟@10.84-11.16 | that you hear the adhan?
 14-18 | يعني الله يمدّ يده إليك | It means Allah extends His hand to you,
