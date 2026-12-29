@@ -1,0 +1,6 @@
+*.mp3
+*.wav
+*.pem
+*.mp4
+clips/
+__pycache__/
