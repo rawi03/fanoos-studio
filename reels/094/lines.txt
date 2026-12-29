@@ -1,0 +1,9 @@
+#const DUR = 30.6, CAPY = 1450;
+1-4 | يا دنيا، أين أنهارُكِ؟ | O world, where are your rivers?
+5-6 | أين أشجارُكِ؟ | Where are your trees?
+7-8 | أين بحارُكِ؟ | Where are your seas?
+9-10 | أين قصورُكِ؟ | Where are your palaces?
+11-12 | أين الملوك؟ | Where are the kings?
+13-14 | أين الملوك؟ | Where are the kings?
+15-17 | أين أبناءُ الملوك؟ | Where are the sons of kings?
+18-19 | أين الجبابرة؟ | Where are the tyrants?
