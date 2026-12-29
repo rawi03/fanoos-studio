@@ -1,0 +1,19 @@
+#const DUR = 44.2, CAPY = 1450;
+0-2 | الذي يُدمن الاستغفار | The one who never stops seeking forgiveness.
+3-5 | ما قلت يستغفر | I did not say "seeks forgiveness":
+6-8 | لكل الناس تستغفر | all people do that.
+10-14 | كيف مسلم ما يستغفر؟ صح؟ | How could a Muslim not? Right?
+15-17 | الذي يُدمن الاستغفار | The one who keeps at it always,
+18-19 | ويلازم الاستغفار | who holds on to it
+20-22 | ويُكثر من الاستغفار | and says it often,
+23-26 | فإنه يختصر سنوات ضوئية | saves himself light years
+27-30 | عن من لا يستغفر | over one who does not.
+32-34 | قل لي كيف | Ask me how.
+35-39 | الرسول صلى الله عليه وسلم | The Messenger, peace be upon him,
+40-42 | هو الصادق المصدوق | the truthful, the trusted,
+43-46 | عليه الصلاة والسلام قال | upon him blessings and peace, said:
+47-49 | من لزم الاستغفار | Whoever holds to seeking forgiveness,
+50-52 | جعل الله له | Allah makes for him
+53-56 | من كل ضيقٍ مخرجًا | a way out of every hardship,
+57-60 | ومن كل همٍّ فرجًا | relief from every worry,
+61-65 | ورزقه من حيث لا يحتسب | and provides for him from where he never expects.
