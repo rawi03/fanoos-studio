@@ -1,0 +1,13 @@
+#const DUR = 22.6, CAPY = 1450;
+0-4 | ابنُ آدمَ يتكبّر على ماذا؟ | Son of Adam, proud of what?
+5-7 | أوّلُك نطفةٌ مَذِرة | Your beginning was a humble drop,
+8-10 | آخرُك جيفةٌ قَذِرة | your end is a lifeless body,
+11-16 | وأنت الآن في جسمك تحمل العَذِرة | and in between you carry waste.
+17-19 | تتكبّر على ماذا؟ | Proud of what?
+20-23 | تؤذيك بقّة، تقتلك شَرْقة | A bug can hurt you, a choke can kill you.
+24-26 | تتكبّر على ماذا؟ | Proud of what?
+27-31 | خرجتَ من مخرج البول مرّتين | Twice you came out by a lowly way.
+32-34 | تتكبّر على ماذا؟ | Proud of what?
+35-40 | خرجتَ من مخرج البول من أبيك | Once from your father,
+41-46 | وخرجتَ من مخرج البول من أمّك | and once from your mother.
+47-49 | تتكبّر على ماذا؟ | Proud of what?
