@@ -1,0 +1,13 @@
+#const DUR = 27.9, CAPY = 1420;
+0-4 | كلُّ تعلّقٍ بغير الله ذلّ | Every attachment to other than Allah is humiliation.
+5-8 | وكما قال ابن القيم | And as Ibn al-Qayyim said:
+9-15 | من تعلّق قلبه بغير الله عُذّب به | whoever ties his heart to others is tormented by it.
+- | ولا@6.78-7.05 بدّ@7.05-7.36 نتعذّب@7.36-8.58 قلبيًّا@8.58-9.54 | And our hearts will surely suffer
+19-22 | بسبب قلة تعلّقنا بالله | because we are so little attached to Allah
+23-25 | وشدّة تعلّقنا بالناس | and so strongly attached to people.
+26-32 | والناس ليس في أيديهم ضرٌّ ولا نفع | People hold neither harm nor benefit in their hands,
+33-38 | وليس في أيديهم تقديمٌ ولا تأخير | and can bring nothing forward or push it back.
+39-43 | وإنما الذي بيده مفاتيح الخيرات | The One in whose hand are the keys of all good
+44-45 | هو الله | is Allah.
+46-50 | الذي بيده مقاليد السماوات والأرض | The One who holds the keys of the heavens and the earth
+51-52 | هو الله | is Allah.
