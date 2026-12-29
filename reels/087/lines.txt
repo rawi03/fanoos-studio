@@ -1,0 +1,42 @@
+#const DUR = 83.2, CAPY = 1410;
+0-5 | لا يدخل الجنةَ من كان في | No one enters Paradise who has
+6-10 | قلبه مثقالُ ذرّةٍ من كبر | a speck of pride in his heart.
+11-16 | الكِبر أولُ معصيةٍ عُصيَ الله بها | Pride: the first sin ever committed,
+17-21 | المعصيةُ التي كانت سببًا لإبليس | the sin that was the cause for Iblis
+22-24 | لإخراجه من الجنة | to be put out of Paradise.
+25-26 | إياك والكبر | Beware of pride,
+27-29 | فإنها معصيةٌ سلوكية | it is a sin in how you behave
+30-33 | تُغضب الإلهَ وتسخطه عليك | that brings Allah's anger on you,
+34-39 | وستدفع ثمنَها في الدنيا قبل الآخرة | and you pay for it here before the next life.
+40-43 | الله عز وجل يقول | Allah says:
+44-47 | العظمةُ إزاري والكبرياءُ ردائي | "Greatness and majesty are Mine alone.
+48-50 | فمن نازعني فيهما | Whoever contends with Me for them,
+51-53 | عذّبتُه ولا أبالي | I punish him."
+54-57 | إني ظلمتُ نفسي ظلمًا | "I have greatly wronged myself":
+- | هذا@33.3-33.42 أبو@33.42-33.56 بكر@33.56-33.82 | that was Abu Bakr.
+60-64 | كيف أجي أنا أقول: أنا؟ | So how can I come and say: "Me"?
+65-68 | بحسنِ ظنٍّ في نفسي | thinking so well of myself,
+69-70 | وأغترُّ وأُعجَب | fooled and full of myself?
+71-75 | يُحشر المتكبرون يوم القيامة كالذرّ | The proud will be raised that Day small as ants,
+76-78 | يطؤهم الناسُ بأقدامهم | with people stepping over them,
+79-80 | لأنه الذرّ | that small.
+81-83 | إن مجالسةَ الفقراء | Sitting with the poor,
+84-85 | ومجالسةَ المساكين | sitting with the needy,
+86 | والتواضع | and humility
+87-89 | علاجٌ لهذا الداء | are the cure for this illness.
+90-93 | أن يُحسنَ الظنَّ بغيره | To think well of others
+94-96 | ويُسيءَ الظنَّ بنفسه | and be hard on oneself:
+97-99 | هذا من التواضع | that is humility.
+100-102 | وذلك الحسنُ البصري | Al-Hasan al-Basri,
+103-106 | لما خرج إلى الناس | when he went out to people,
+107-112 | يقول: رأيتكم أكثرتم الحديثَ عن التواضع | said: "You talk so much about humility.
+113-117 | إنما التواضعُ لا تلقى أحدًا | Humility is that you meet no one
+118-122 | إلا وظننتَ أنه خيرٌ منك | without thinking he is better than you."
+123-124 | هذا التواضع | This is humility:
+125-129 | هو خيرٌ منك، أنت متواضع | he is better than you; now you are humble.
+130-136 | وذلك لما الإنسانُ يجد إنسانًا أكبرَ منك | So when you meet someone older,
+137-140 | إذا وجدتَ أكبرَ منك | when you find someone older than you,
+141-144 | فقل: سبقني إلى الخيرات | say: he is ahead of me in good deeds.
+145-148 | وإذا وجدتَ أصغرَ منك | And when you find someone younger,
+149-152 | قل: سبقتُه إلى الذنوب | say: I am ahead of him in sins.
+153-155 | كلُّ الحالات محسنة | Either way, you win.
