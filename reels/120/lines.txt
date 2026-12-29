@@ -1,0 +1,18 @@
+#const DUR = 37.9, CAPY = 1410;
+0-3 | أبغضُ رجلٍ إلى الله | The most hated man to Allah.
+4-7 | والحديث رواه البخاري عن | The hadith is in al-Bukhari,
+8-11 | عائشة رضي الله عنها | from Aishah, may Allah be pleased with her.
+12-15 | أبغضُ رجلٍ إلى الله | The most hated man to Allah:
+16-17 | الألدُّ الخَصِم | the stubborn, quarrelsome one.
+18-20 | ودائمًا في مشاكل | Always in problems,
+21-23 | ودائمًا حادُّ الطبع | always sharp-tempered,
+24-29 | ودائمًا لا أريكم إلا ما أرى | always: my opinion only.
+30-32 | هذا أفشل وأحقر | He is the most failed, the lowest,
+33-34 | وأبغضُ رجل | and the most hated man.
+40-42 | الله ما يحبه | Allah does not love him,
+43-45 | وهو الذي خلقه | though He created him.
+46-49 | لأن الله يحب الهيّن | Because Allah loves the easy-going.
+50-53 | الله رفيقٌ يحب الرفق | Allah is gentle and loves gentleness.
+54-56 | الله يحب الهيّن | Allah loves the easy-going.
+57-61 | ولذلك أهل النار كلُّ عُتُلٍّ | That is why the people of the Fire are every harsh,
+62 | جوّاظ | arrogant one.
