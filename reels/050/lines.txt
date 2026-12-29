@@ -1,0 +1,5 @@
+#const DUR = 32.8, CAPY = 1420;
+0-4 | لأظلّ أبكي عند بابك خالقي | I will keep weeping at Your door, my Creator,
+5-9 | فاقبل من العبد الفقير بُكاه | so accept from this poor servant his tears.
+10-13 | ويظلّ محرابي يعانق أدمعي | And my prayer niche keeps embracing my tears.
+14-18 | الله يا الله يا الله | Allah, O Allah, O Allah.
