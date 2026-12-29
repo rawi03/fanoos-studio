@@ -3,7 +3,8 @@
 set -e; D=$1; O=$2; R=$3; OUT=style/glow-line/tools/outro/outro.mp4
 L=$(python3 -c "import json;print(json.load(open('$D/meta.json'))['dur'])")
 ffmpeg -v error -y -i "$D/raw.mp4" -vf "scale=108:192:flags=area,format=gray" -f rawvideo /tmp/d.raw
-ffmpeg -v error -y -i "$D/raw.mp4" -i "$D/audio.flac" -i $OUT -filter_complex "[0:v]fps=60,format=yuv420p,setsar=1,tpad=stop_mode=clone:stop_duration=0.6,settb=1/60[a];[2:v]fps=60,scale=1080:1920,format=yuv420p,setsar=1,settb=1/60[b];[a][b]xfade=transition=fade:duration=0.6:offset=$L[v];[1:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:$L,asetpts=PTS-STARTPTS[x];[2:a]aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS[y];[x][y]concat=n=2:v=0:a=1[au]" -map '[v]' -map '[au]' -r 60 -c:v libx264 -crf 23 -maxrate 7M -bufsize 14M -preset medium -pix_fmt yuv420p -profile:v high -c:a aac -b:a 192k -movflags +faststart "$O"
+M=$(python3 -c "print(int(min(7000, 88*8*1024*1.0/($L+3)-200)))"); PR=medium; [ $M -lt 6000 ] && PR=slow
+ffmpeg -v error -y -i "$D/raw.mp4" -i "$D/audio.flac" -i $OUT -filter_complex "[0:v]fps=60,format=yuv420p,setsar=1,tpad=stop_mode=clone:stop_duration=0.6,settb=1/60[a];[2:v]fps=60,scale=1080:1920,format=yuv420p,setsar=1,settb=1/60[b];[a][b]xfade=transition=fade:duration=0.6:offset=$L[v];[1:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:$L,asetpts=PTS-STARTPTS[x];[2:a]aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS[y];[x][y]concat=n=2:v=0:a=1[au]" -map '[v]' -map '[au]' -r 60 -c:v libx264 -crf 23 -maxrate ${M}k -bufsize $((M*2))k -preset $PR -pix_fmt yuv420p -profile:v high -c:a aac -b:a 192k -movflags +faststart "$O"
 python3 - "$D" "$O" "$L" > "$R" <<'P'
 import numpy as np,subprocess,sys
 D,O,L=sys.argv[1:]; a=np.fromfile('/tmp/d.raw',np.uint8).reshape(-1,192,108).astype(np.float32); d=np.abs(np.diff(a,axis=0)).mean((1,2))
