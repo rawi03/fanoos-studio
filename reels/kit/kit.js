@@ -164,3 +164,6 @@ const splash = (x, X, Y, u, s = 1) => { if (u <= 0 || u >= 1) return; for (let i
 const wvC = (X, t, d = 0, A = 34) => -(A * (Math.sin(X / 430 - t * 1.3 + d) + .5 * Math.sin(X / 190 + t * 1.6 + d * 2) + .22 * Math.sin(X / 90 - t * 2.4 + d)));
 const slopeC = (X, t, A) => Math.atan2(wvC(X + 160, t, 0, A) - wvC(X - 160, t, 0, A), 320);
 const dock = (x, c, a, b, y = -70) => { for (let X = a + 40; X < b; X += 210) { x.fillStyle = '#2a1b16'; x.fillRect(X, y, 30, 420); } fillP(x, [[a, y - 24], [b, y - 24], [b, y + 14], [a, y + 14]], '#4a3022'); line(x, [[a, y - 24], [b, y - 24], [b, y + 14]], c.lw, c.lc, .5); for (let X = a; X < b; X += 92) { x.strokeStyle = 'rgba(20,12,8,.6)'; x.lineWidth = 4; x.beginPath(); x.moveTo(X, y - 24); x.lineTo(X, y + 14); x.stroke(); } };
+
+// a man who turns round: k 0 = first way, 1 = the other
+const manT = (p, X, k, f, o) => { if (k < 1) { p.save(); p.globalAlpha *= 1 - k * k; man(p, X, { ...o, f }); p.restore(); } if (k > 0) { p.save(); p.globalAlpha *= 1 - (1 - k) ** 2; man(p, X, { ...o, f: -f }); p.restore(); } };
