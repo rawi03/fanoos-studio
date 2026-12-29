@@ -1,0 +1,14 @@
+#const DUR = 30.45, CAPY = 1410;
+0-4 | لا يوجد علمٌ يؤخذ بسرعة | No knowledge is taken quickly.
+5-9 | ولذلك يقول الإمام محمد بن | That is why Imam Muhammad ibn
+10-14 | شهابٍ الزهري عليه رحمة الله | Shihab al-Zuhri, may Allah have mercy on him, says:
+15-18 | العلمُ إن أعطيتَه كلَّك | "Give knowledge all of you
+19-20 | أعطاك بعضَه | and it gives you a part of it.
+21-26 | وإن أخذتَه جملةً ذهب منك جملة | Take it all at once and it leaves you all at once."
+27-30 | العلمُ لا يُنال بسنة | It is not reached in one year,
+31-32 | ولا سنتين | nor two,
+33-36 | ولا ثلاثٍ ولا أربع | nor three, nor four.
+37-41 | بل يحتاج إلى أمدٍ طويل | It needs a long stretch of time
+42-43 | وجادّةٍ مستمرة | and a steady road.
+44-46 | إذن وطّن نفسك | So settle yourself:
+47-49 | أن العلمَ طويل | knowledge is long.
