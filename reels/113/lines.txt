@@ -1,0 +1,10 @@
+#const DUR = 16.7, CAPY = 1410;
+0-5 | يقول النبيُّ صلى الله عليه وسلم | The Prophet, peace be upon him, says:
+6-8 | إذا غضبتَ فاسكت | If you get angry, stay silent.
+- | إذا@4.7-4.92 غضبتَ@4.92-5.36 فاسكت@5.36-6.0 | If you get angry, stay silent.
+- | إذا@6.1-6.25 غضبتَ@6.25-6.6 فاسكت@6.6-7.15 | If you get angry, stay silent.
+- | اسكت@8.9-9.4 | Silent.
+- | اسكت@10.15-10.7 | Silent.
+- | لأنك@12.5-13.1 ستقول@13.12-13.6 | Because you will say
+- | شيئًا@13.66-13.9 تندمُ@13.9-14.2 عليه@14.2-14.4 | something you will regret
+22-24 | بعد ذلك غالبًا | afterwards, most likely.
