@@ -1,0 +1,16 @@
+#const DUR = 36.9, CAPY = 1410;
+0-1 | يهنئونني بالتوبة | They congratulated me on my repentance,
+2-3 | يهنئونني بالتوبة | congratulated me on my repentance,
+4-5 | ويقولون لي | and told me:
+6-9 | لِتَهنِكَ توبةُ الله عليك | May you rejoice that Allah has accepted your repentance.
+10-12 | حتى دخلت المسجد | Until I entered the mosque,
+13-19 | فإذا رسول الله صلى الله عليه وسلم | and there was the Messenger of Allah, peace be upon him,
+- | جالسٌ@18.3-19.0 حوله@19.0-19.4 الناس@19.4-19.85 | sitting with people around him.
+22-26 | فقام طلحة بن عبيد الله | Then Talhah ibn Ubaydullah stood up,
+27-29 | رضي الله عنه | may Allah be pleased with him,
+30-31 | يهرول حتى | hurrying, until
+32-33 | صافحني وهنّأني | he shook my hand and congratulated me.
+34-37 | والله ما قام رجلٌ | By Allah, no other man
+38-40 | من المهاجرين غيرُه | of the Emigrants stood up but him.
+41-45 | فكان كعبٌ رضي الله عنه | And Ka'b, may Allah be pleased with him,
+46-48 | لا ينساها لطلحة | never forgot it for Talhah.
