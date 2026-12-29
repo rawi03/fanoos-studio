@@ -1,0 +1,55 @@
+#const DUR = 136, CAPY = 1450;
+0-2 | تسعة وتسعين سجل | Ninety-nine records,
+3-7 | كل سجل طوله مدّ البصر | each as long as the eye can see,
+8-9 | وكلها سيئات | and all of them sins.
+10-14 | وفي الكفة الثانية بطاقة صغيرة | On the other side, one small card.
+15-18 | تتوقع أي كفة بتثقل؟ | Which side do you think is heavier?
+19-24 | قال النبي صلى الله عليه وسلم | The Prophet, peace be upon him, said:
+25-30 | إن الله سيخلّص رجلًا من أمتي | Allah will single out a man of my nation
+31-35 | على رؤوس الخلائق يوم القيامة | before all creation on the Day of Resurrection
+36-40 | فينشر عليه تسعة وتسعين سجلًا | and unroll ninety-nine records for him,
+41-45 | كل سجل مثل مدّ البصر | each reaching as far as the eye can see.
+46-50 | تخيل الخلائق كلها واقفة بتشوف | Imagine everyone standing and watching.
+51-56 | ثم يقول: أتنكر من هذا شيئًا؟ | Then He says: Do you deny any of this?
+57-59 | أظلمك كتبتي الحافظون؟ | Did My recording scribes wrong you?
+60-63 | فيقول: لا يا رب | He says: No, my Lord.
+64-66 | فيقول: أفلك عذر؟ | He says: Have you an excuse?
+67-70 | فيقول: لا يا رب | He says: No, my Lord.
+71-76 | لا عذر ولا حجة ولا مهرب | No excuse, no argument, no way out.
+77-81 | وهنا الكل يحسب أنها انتهت | Here everyone thinks it is over.
+82-87 | فيقول: بلى، إن لك عندنا حسنة | He says: Yes, you have one good deed with Us,
+88-92 | فإنه لا ظلم عليك اليوم | and no wrong will be done to you today.
+93-95 | فتخرج بطاقة فيها | Then a card comes out, and on it:
+96-101 | أشهد أن لا إله إلا الله | I bear witness that there is no god but Allah
+102-106 | وأشهد أن محمدًا عبده ورسوله | and that Muhammad is His servant and messenger.
+107-109 | فيقول: احضر وزنك | He says: Come and see your weighing.
+110-115 | فيقول: يا رب ما هذه البطاقة | He says: My Lord, what is this card
+116-118 | مع هذه السجلات؟ | beside all these records?
+119-122 | نفس سؤالك قبل شوي | The same question you had a moment ago.
+123-126 | فقال: إنك لا تُظلم | He said: You will not be wronged.
+127-130 | فتوضع السجلات في كفة | The records are placed on one side
+131-133 | والبطاقة في كفة | and the card on the other.
+134-135 | فطاشت السجلات | The records flew up,
+136-137 | وثقلت البطاقة | and the card was heavier.
+138-143 | فلا يثقل مع اسم الله شيء | Nothing outweighs the name of Allah.
+144-146 | هذه رحمة الله | This is the mercy of Allah,
+147-151 | أوسع من كل اللي تتخيله | wider than anything you can imagine.
+152-153 | بس انتبه | But take note:
+154-156 | البطاقة ما ثقلت | the card was not heavy
+157-161 | لأنها كلمة على اللسان بس | because it was only words on a tongue.
+162-165 | ثقلت لأنها انقالت بصدق | It was heavy because it was said sincerely.
+166-170 | وقال صلى الله عليه وسلم | And he said, peace be upon him,
+171-176 | لمعاذ بن جبل رضي الله عنه | to Muadh ibn Jabal, may Allah be pleased with him:
+177-185 | ما من أحد يشهد أن لا إله إلا الله | No one bears witness that there is no god but Allah
+186-192 | وأن محمدًا رسول الله صدقًا من قلبه | and Muhammad is His messenger, truly from the heart,
+193-197 | إلا حرّمه الله على النار | but Allah keeps him from the Fire.
+198-202 | قال معاذ: يا رسول الله | Muadh said: Messenger of Allah,
+203-207 | أفلا أخبر به الناس فيستبشروا؟ | shall I not tell people, so they rejoice?
+208-212 | قال صلى الله عليه وسلم | He said, peace be upon him:
+213-214 | إذًا يتّكلوا | Then they would rely on it.
+215-219 | يعني يتكلون عليها ويقل عملهم | They would lean on it and do less.
+220-224 | البشارة الصادقة ما تخليك تقعد | Truly good news does not sit you down.
+225-226 | تخليك تقوم | It makes you get up.
+227-230 | الليلة، قبل لا تنام | Tonight, before you sleep,
+231-233 | قلها من قلبك | say it from your heart:
+234-237 | لا إله إلا الله | There is no god but Allah.
