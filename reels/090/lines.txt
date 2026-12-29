@@ -1,0 +1,8 @@
+#const DUR = 16.4, CAPY = 1450;
+0-3 | إبليس والدنيا ونفسي والهوى | Iblis, the world, my self and desire:
+4-7 | كيف الخلاصُ وكلُّهم أعدائي؟ | how do I escape, when all are my enemies?
+8-12 | إبليسُ يسعى في طريق مهالكي | Iblis works at the road to my ruin,
+13-16 | والنفسُ تأمرني بكلِّ بلاءِ | my own self urges me to every harm,
+17-18 | وزخارفُ الدنيا | and the glitter of the world
+19-22 | تقول: أما ترى حُسني | says: do you not see my beauty,
+23-25 | وفخرَ ملابسي وبهائي؟ | my proud clothes and my splendour?
