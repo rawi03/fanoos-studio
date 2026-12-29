@@ -1,0 +1,4 @@
+#!/bin/sh
+# finish.sh <project dir> <audio> <out.mp4>: recitation + a soft dissolve into the «تابِعنا» card
+T=$(cd "$(dirname "$0")" && pwd); D=$1; L=$(sed -n 's/^const DUR = \([0-9.]*\);.*/\1/p' "$D/words.js")
+ffmpeg -v error -y -i "$D/raw.mp4" -i "$2" -i $T/outro/outro.mp4 -filter_complex "[0:v]fps=60,format=yuv420p,setsar=1,tpad=stop_mode=clone:stop_duration=0.6,settb=1/60[a];[2:v]fps=60,scale=1080:1920,format=yuv420p,setsar=1,settb=1/60[b];[a][b]xfade=transition=fade:duration=0.6:offset=$L[v];[1:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:$L,asetpts=PTS-STARTPTS[x];[2:a]aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS[y];[x][y]concat=n=2:v=0:a=1[au]" -map '[v]' -map '[au]' -r 60 -c:v libx264 -crf 23 -preset medium -c:a aac -b:a 256k -movflags +faststart "$3"
