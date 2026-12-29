@@ -34,10 +34,10 @@ jobs:
         run: |
           D="$PWD/reels/$REEL"; [ -f "$D/film.js" ] || sh style/glow-line/tools/build.sh "$D"; S=$(date +%s)
           cd ~/lemo-opuscar && node core/render/video.mjs "$D" --fps 60 --workers "$(nproc)" --size 1080x1920 --out "$D/raw.mp4"
-          echo "$REEL $(nproc) cores $(( $(date +%s)-S )) s $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/raw.mp4")" > /tmp/time.txt; cat /tmp/time.txt; cp "$D/raw.mp4" /tmp/raw.mp4
+          echo "$REEL $(nproc) cores $(( $(date +%s)-S )) s $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/raw.mp4")" > /tmp/time.txt; cat /tmp/time.txt; ffmpeg -v error -y -i "$D/raw.mp4" -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p /tmp/raw.mp4; ls -la /tmp/raw.mp4
       - name: hand the silent picture back on its own branch
         env: { REEL: '${{ matrix.reel }}', GH_TOKEN: '${{ github.token }}' }
         run: |
-          mkdir /tmp/o && cd /tmp/o && git init -q && git checkout -q -b "out-$REEL" && cp /tmp/raw.mp4 /tmp/time.txt . && git add -f .
+          mkdir /tmp/o && cd /tmp/o && git init -q && git checkout -q -b "out-$REEL" && split -b 90M /tmp/raw.mp4 raw.part. && cp /tmp/time.txt . && git add -f .
           git -c user.name=fanoos-bot -c user.email=bot@users.noreply.github.com commit -qm "$REEL"
           git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "out-$REEL"
