@@ -1,0 +1,13 @@
+#const DUR = 33.6, CAPY = 1420;
+0-4 | اللهم اجعل أبي من الذين | O Allah, make my father one of those
+5-10 | لا خوفٌ عليهم ولا هم يحزنون | who have no fear, and who do not grieve.
+11-16 | اللهم أسعِد أبي كما أسعدني كثيرًا | Allah, make my father happy, as he made me happy.
+17-23 | اللهم أسنِد أبي كما سندني صغيرًا وكبيرًا | Allah, hold him up, as he held me, small and grown.
+24-28 | اللهم تقبّل من أبي أعماله | O Allah, accept my father's deeds,
+29-30 | صغيرَها وكبيرَها | the small and the great.
+31-34 | اللهم تقبّل من أبي | O Allah, accept from my father.
+35-39 | اللهم اجعل أبي من الذين | O Allah, make my father one of those
+40-42 | يسعدون ولا يشقَون | who are happy and never wretched.
+43-46 | وأكرمه بجنانك، جنانِ الخالدين | Honour him with Your gardens, the lasting gardens.
+47-50 | وأكرمه بجنانك، جنانِ الخلد | Honour him with Your gardens, the gardens of eternity,
+51-53 | يا ربَّ العالمين | O Lord of the worlds.
