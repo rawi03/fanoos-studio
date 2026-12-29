@@ -1,0 +1,40 @@
+#const DUR = 67.75, CAPY = 1410;
+0-4 | الشباب دلوقتي يبصّ يمين وشمال | Young people today look right and left
+5-9 | يلاقي كله إيه؟ يقول لك: | and see everyone, and tell you:
+10-14 | ما كله ضايع يا عم | "Everyone is lost, man."
+15-17 | ما كله ضايع | "Everyone is lost."
+18-22 | فإيه؟ يعني إيه كله ضايع؟ | So what does "everyone is lost" mean?
+23-26 | يعني أنت متخيّل مثلًا | Do you imagine, say,
+27-30 | لو كله يستحق النار | if everyone deserved the Fire,
+31-35 | افترضنا كده إن كل الشباب | suppose all the young people
+36-39 | اللي حولك يستحقوا النار | around you deserved it,
+40-45 | أنت فاكر يعني هتيجي يوم القيامة | you think on the Day of Judgment
+- | فربنا@14.12-14.46 هيلاقيهم@14.46-14.72 كتير@14.72-15.04 | there will be too many,
+50-55 | فهيقول: لا، النار مش هتكفي مثلًا؟ | and there will not be enough room?
+- | لا،@19.76-19.92 ما@19.92-20.05 أقدرش@20.05-20.28 أعمل@20.28-20.58 ده؟@20.58-20.74 | "No, that cannot be done"?
+60-65 | حاشا! هؤلاء في النار ولا أبالي | Far from it! "These are for the Fire, and I do not mind."
+66-70 | طب النار تكفي؟ أوه، تكفي | Is there room? Oh, there is.
+71-75 | يَوْمَ نَقُولُ لِجَهَنَّمَ هَلِ امْتَلَأْتِ | "On the Day We say to Hell: are you full?"
+- | ما@28.5-29.02 بتتمليش@29.02-29.7 | It does not fill.
+78-81 | وَتَقُولُ هَلْ مِن مَّزِيدٍ | "And it says: is there any more?"
+83-87 | فهذا هو الربُّ الذي نعبده | This is the Lord we worship.
+88-90 | رحمنٌ رحيم، نعم | Most Merciful, yes.
+91-94 | لكن في نفس الآية | But right there:
+95-98 | نَبِّئْ عِبَادِي أَنِّي أَنَا | "Tell My servants that I am
+99-100 | الْغَفُورُ الرَّحِيمُ | the Forgiving, the Merciful."
+101-103 | بعدها على طول | Straight after it:
+104-108 | وَأَنَّ عَذَابِي هُوَ الْعَذَابُ الْأَلِيمُ | "and that My punishment is the painful one."
+109-111 | فتعرفُ الجنةَ والنار | So you know Paradise and the Fire,
+112-114 | تعرفُ حقارةَ الدنيا | you know how small this world is,
+115-118 | تعرفُ ربَّك سبحانه وتعالى | you know your Lord, glorified and exalted,
+119-120 | بأسمائه وصفاته | by His names and attributes.
+121-124 | تلك من أصعب الآيات | One of the hardest ayat,
+125-128 | التي تزلزل، بتخوّفني فعلًا | that shakes me and truly scares me,
+129-132 | قولُ الله عز وجل | is the word of Allah:
+- | يَٰنِسَاءَ@53.3-53.62 النَّبِيِّ@53.62-54.32 | "Wives of the Prophet,
+136-140 | مَن يَأْتِ مِنكُنَّ بِفَٰحِشَةٍ مُّبَيِّنَةٍ | whoever of you commits a clear wrong,
+141-144 | يُضَٰعَفْ لَهَا الْعَذَابُ ضِعْفَيْنِ | her punishment is doubled."
+145-148 | اللي بيخوّفني ختامُ الآية | What scares me is how the ayah ends:
+149-153 | وَكَانَ ذَٰلِكَ عَلَى اللَّهِ يَسِيرًا | "and that is easy for Allah."
+154-156 | الخطاب لأمهات المؤمنين | That was said to the Mothers of the Believers.
+157-161 | فأنت مين؟ أنت تطلع إيه؟ | So who are you? What are you?
