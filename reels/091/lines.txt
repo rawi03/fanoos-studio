@@ -1,0 +1,7 @@
+#const DUR = 15.7, CAPY = 1450;
+1-2 | تعصي الإلهَ | You disobey God
+3-5 | وأنت تزعم حبَّه | while you claim to love Him.
+6-10 | هذا لعمري في القياسِ شنيعُ | By any measure, that is a shameful thing.
+11-14 | لو كان حبُّك صادقًا | If your love were true,
+15 | لأطعتَه | you would have obeyed Him.
+16-20 | إنّ المحبَّ لمن أحبَّ مطيعُ | The one who loves obeys the one he loves.
