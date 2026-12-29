@@ -1,0 +1,19 @@
+#const DUR = 33.2, CAPY = 1420;
+- | تبغاها؟@0.2-2.0 | Do you want her?
+- | إنك@2.95-3.28 تتزوّجها@3.28-3.9 | To marry her?
+5-9 | عارف إن وضعك المادي صعب | I know your money situation is hard,
+10-16 | لكن صدّقني لو صدقت النية مع الله | but believe me, if your intention with Allah is true,
+17-19 | ربي رح يرزقك | my Lord will provide for you
+20-23 | من حيث لا تحتسب | from where you do not expect.
+24-29 | وهذا وعدٌ وحقٌّ من الله تعالى | This is a promise and a right from Allah.
+30-36 | والدليل قول النبي صلى الله عليه وسلم | The proof is what the Prophet, peace be upon him,
+37-38 | لمّا قال | said:
+39-43 | ثلاثةٌ حقٌّ على الله عونُهم | Three whom Allah has taken it upon Himself to help,
+44-47 | منهم الناكحُ يريد العفاف | among them: the one who marries seeking chastity.
+48-52 | فاليوم في الليل افرش سجادتك | So tonight, spread your prayer mat,
+53-55 | واصدق في نيّتك | be true in your intention,
+56-61 | وادعُ من قلبك واطلب من الله | pray from your heart and ask Allah,
+62-64 | سبحانه وتعالى العون | glorified and exalted, for help.
+65-69 | وكن صادقًا في حبك ورغبتك | Be truthful in your love and your wish,
+70-71 | خذ بالأسباب | take the practical steps,
+72-78 | وشوف كيف عطاء الله تعالى رح يصير | and see how the giving of Allah will come.
