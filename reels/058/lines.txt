@@ -1,0 +1,9 @@
+#const DUR = 44.9;
+- | مَّا@0.0-.25 لَكُمْ@.25-1.1 لَا@1.1-1.7 تَرْجُونَ@1.7-2.8 لِلَّهِ@2.8-3.9 وَقَارًا@3.9-5.9 | What is wrong with you, that you do not fear the greatness of Allah,
+- | مَّا@6.3-6.8 لَكُمْ@6.8-8.0 لَا@8.0-8.5 تَرْجُونَ@8.5-10.2 لِلَّهِ@10.2-11.8 وَقَارًا@11.8-14.0 | what is wrong with you, that you do not fear the greatness of Allah,
+- | مَّا@14.2-14.8 لَكُمْ@14.8-16.2 لَا@16.2-16.6 تَرْجُونَ@16.6-17.8 لِلَّهِ@17.8-18.7 وَقَارًا@18.7-20.7 | what is wrong with you, that you do not fear the greatness of Allah,
+- | وَقَدْ@20.9-22.0 خَلَقَكُمْ@22.0-23.3 أَطْوَارًا@23.3-24.9 | when He created you in stages?
+- | أَلَمْ@25.0-25.8 تَرَوْاْ@25.8-26.5 كَيْفَ@26.5-27.0 خَلَقَ@27.0-27.9 اللَّهُ@27.9-28.35 | Have you not seen how Allah created
+- | سَبْعَ@28.4-29.6 سَمَٰوَٰتٍ@29.6-31.3 طِبَاقًا@31.3-33.8 | seven heavens, one above another,
+- | وَجَعَلَ@34.2-35.2 الْقَمَرَ@35.2-36.1 فِيهِنَّ@36.1-37.0 نُورًا@37.0-38.4 | and made the moon a light among them,
+- | وَجَعَلَ@38.5-40.5 الشَّمْسَ@40.5-41.7 سِرَاجًا@41.7-44.3 | and made the sun a lamp?
