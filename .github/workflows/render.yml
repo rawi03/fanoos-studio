@@ -11,11 +11,12 @@ jobs:
     outputs: { reels: '${{ steps.l.outputs.reels }}' }
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        with: { fetch-depth: 0, sparse-checkout: requests }
       - id: l
         run: |
-          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- requests | grep render- | head -1)
-          echo "reels=$(jq -R -s -c 'split("\n")|map(select(length>0))' "$f")" >> "$GITHUB_OUTPUT"
+          B=${{ github.event.before }}; git cat-file -e $B 2>/dev/null || B=HEAD~1
+          git diff --name-only --diff-filter=AM $B HEAD -- requests | grep render- | xargs cat | sort -u > /tmp/l; cat /tmp/l
+          echo "reels=$(jq -R -s -c 'split("\n")|map(select(length>0))' /tmp/l)" >> "$GITHUB_OUTPUT"
   reel:
     needs: list
     runs-on: ubuntu-latest
@@ -24,20 +25,23 @@ jobs:
       fail-fast: false
       max-parallel: 18
       matrix: { reel: '${{ fromJSON(needs.list.outputs.reels) }}' }
+    env: { REEL: '${{ matrix.reel }}', GH_TOKEN: '${{ github.token }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && sh style/glow-line/tools/setup.sh
-      - name: render the picture (no audio here)
-        env: { REEL: '${{ matrix.reel }}' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy pillow && sh style/glow-line/tools/setup.sh
+      - name: render
         run: |
-          D="$PWD/reels/$REEL"; [ -f "$D/film.js" ] || sh style/glow-line/tools/build.sh "$D"; S=$(date +%s)
-          cd ~/lemo-opuscar && node core/render/video.mjs "$D" --fps 60 --workers "$(nproc)" --size 1080x1920 --out "$D/raw.mp4"
-          echo "$REEL $(nproc) cores $(( $(date +%s)-S )) s $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/raw.mp4")" > /tmp/time.txt; cat /tmp/time.txt; ffmpeg -v error -y -i "$D/raw.mp4" -c:v libx264 -crf 22 -preset fast -pix_fmt yuv420p /tmp/raw.mp4; ls -la /tmp/raw.mp4
-      - name: hand the silent picture back on its own branch
-        env: { REEL: '${{ matrix.reel }}', GH_TOKEN: '${{ github.token }}' }
+          D="$PWD/reels/$REEL"; [ -d "$D/fonts" ] || cp -r style/glow-line/engine/fonts "$D/"; S=$(date +%s)
+          (cd ~/lemo-opuscar && node core/render/video.mjs "$D" --fps 60 --workers "$(nproc)" --size 1080x1920 --out "$D/raw.mp4")
+          mkdir -p /tmp/v /tmp/k; sh tools/finish_reel.sh "$D" /tmp/v/video.mp4 /tmp/k/$REEL.txt
+          echo "render_s $(( $(date +%s)-S )) size $(stat -c %s /tmp/v/video.mp4)" >> /tmp/k/$REEL.txt; cat /tmp/k/$REEL.txt
+          cp "$D/cover.jpg" "$D/caption.txt" /tmp/v/
+      - name: save to its numbered folder
         run: |
-          mkdir /tmp/o && cd /tmp/o && git init -q && git checkout -q -b "out-$REEL" && split -b 90M /tmp/raw.mp4 raw.part. && cp /tmp/time.txt . && git add -f .
-          git -c user.name=fanoos-bot -c user.email=bot@users.noreply.github.com commit -qm "$REEL"
-          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "out-$REEL"
+          put() { BR=$1; SRC=$2; DST=$3; U="https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git"
+            for t in $(seq 1 25); do rm -rf /tmp/o; if git ls-remote --exit-code "$U" "refs/heads/$BR" >/dev/null; then git clone -q --depth 1 --filter=blob:none --no-checkout -b $BR "$U" /tmp/o; cd /tmp/o; git sparse-checkout set --no-cone "/$DST/*"; git checkout -q $BR; else mkdir /tmp/o; cd /tmp/o; git init -q; git checkout -q -b $BR; git remote add origin "$U"; fi
+              mkdir -p "$DST"; cp $SRC/* "$DST/"; git add --sparse -A "$DST"; git -c user.name=fanoos-bot -c user.email=bot@users.noreply.github.com commit -qm "$REEL" || return 0
+              git push -q origin $BR && return 0; sleep $(( RANDOM % 12 + 2 )); done; return 1; }
+          put videos /tmp/v "$REEL" && put checks /tmp/k checks
