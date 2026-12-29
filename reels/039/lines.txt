@@ -1,0 +1,18 @@
+#const DUR = 37.7, CAPY = 1420;
+0-3 | فأنت قلقان من إيه؟ | So what are you worried about?
+4-7 | قلقان ليه على رزقك؟ | Why worry about your provision?
+8-11 | وقلقان ليه على بكرة؟ | And why worry about tomorrow?
+12-13 | ليه؟ ليه؟ | Why? Why?
+14-15 | حيٌّ قيّوم | Ever-Living, Sustainer of all,
+16-17 | سبحانه وتعالى | glorified and exalted is He.
+18-22 | خايف ليه من فلان وعلّان؟ | Why be afraid of this one and that one?
+23-24 | ليه خايف؟ | Why are you afraid?
+25-26 | حيٌّ قيّوم | Ever-Living, Sustainer of all,
+27-28 | سبحانه وتعالى | glorified and exalted is He.
+29-31 | هو القائم عليك | He is the One who sustains you,
+32-35 | والقائم على فلان ده | and sustains that person too.
+36-39 | فأنت قلقان ليه منه؟ | So why worry about him,
+40-42 | وخايف ليه منه؟ | and why fear him?
+43-46 | بتترجّى ليه فلان وعلّان؟ | Why beg this one and that one?
+47-49 | هو حيٌّ قيّوم | He is Ever-Living, Sustainer of all.
+50-51 | فارجُه هو | So put your hope in Him.
