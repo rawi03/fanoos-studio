@@ -394,7 +394,8 @@ function route(P, step) { const c = (a, b, d, e, u) => .5 * (2 * b + (d - a) * u
 const at = (R, u) => { const f = Math.max(0, Math.min(R.length - 1.001, u)), i = Math.floor(f), k = f - i, a = R[i], b = R[i + 1]; let d = b[2] - a[2]; d = Math.atan2(Math.sin(d), Math.cos(d)); return [lerp(a[0], b[0], k), lerp(a[1], b[1], k), a[2] + d * k]; };
 // wind: long soft streaks running left (dir -1) or right
 function wind(x, t, n, seed, X0, Y0, w, h, v, col, a) { x.save(); x.lineCap = 'round'; for (let i = 0; i < n; i++) { const s = .5 + hsh(seed + i * 3), l = 70 + 170 * hsh(seed + i * 7), px = X0 + ((((hsh(seed + i) * w + t * v * s) % w) + w) % w), py = Y0 + hsh(seed + i * 5) * h + 16 * Math.sin(t * 2 + i), e = Math.min(1, (px - X0) / 200, (X0 + w - px) / 200); x.strokeStyle = `rgba(${col},${a * s * Math.max(0, e)})`; x.lineWidth = 1.5 + 2.5 * hsh(seed + i * 11); x.beginPath(); x.moveTo(px, py); x.quadraticCurveTo(px + l / 2, py - 10 * Math.sin(t * 3 + i), px + l, py + 4); x.stroke(); } x.restore(); }
-const EMFIX = S => S.forEach(L => L.forEach(l => { if (l.em) { const f = l.em; l.em = (x, t) => { if (x === bl) { x.save(); x.globalAlpha = .3; f(x, t); x.restore(); } else f(x, t); }; } }));
+// bloom of each shot fades with its cross-dissolve; call EMFIX(SHOTS) after SHOTS
+const EMFIX = SH => SH.forEach((s, i) => { const nx = SH[i + 1], pv = SH[i - 1], kf = t => (pv ? ss(seg(t, s[0], pv[1])) : 1) * (nx ? 1 - ss(seg(t, nx[0], s[1])) : 1); s[2].forEach(l => { if (l.em) { const f = l.em; l.em = (x, t) => { if (x === bl) { x.save(); x.globalAlpha = .3 * kf(t); f(x, t); x.restore(); } else f(x, t); }; } }); });
 const GR = [(g, t) => { const gr = g.createLinearGradient(0, 0, 0, 560); gr.addColorStop(0, 'rgba(4,4,12,.78)'); gr.addColorStop(.6, 'rgba(4,4,12,.5)'); gr.addColorStop(1, 'rgba(4,4,12,0)'); g.fillStyle = gr; g.fillRect(0, 0, W, 560); },
  (g, t) => { g.save(); g.globalCompositeOperation = 'overlay'; g.globalAlpha = .5; const f = Math.floor(t * 30); g.translate(-((f * 73) % 256), -((f * 151) % 256)); g.fillStyle = g.createPattern(grain, 'repeat'); g.fillRect(0, 0, W + 256, H + 256); g.restore(); },
  (g, t) => { if (NOSUB) return; for (const [a, b, s] of ENG) { const k = E(t, a, a + .2) * (1 - E(t, b - .15, b)); if (k <= 0) continue; g.save(); g.globalAlpha = k; g.direction = 'ltr'; g.font = 'italic 500 42px Lora'; g.textAlign = 'center'; g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 14; g.fillStyle = '#f3ead6'; g.fillText(s, W / 2, 342); g.restore(); } }];
@@ -495,7 +496,7 @@ const S4 = [map4, { fn: (x, t) => { const u = u4(t); R4.forEach((p, i) => { if (
 const cam4 = t => { const q = [0, 0]; let w = 0; for (let i = -6; i <= 6; i++) { const g0 = Math.exp(-i * i / 14), p = at(R4, u4(t + i * .07)); q[0] += p[0] * g0; q[1] += p[1] * g0; w += g0; } return cam(lerp(q[0] / w, 540, .42), q[1] / w + 20, tr(t, [[9.3, 1.25], [10.4, 1.0], [12.3, 1.05], [13.9, 1.42]])); };
 
 // ---------- 5. the lamps go out in the wind ----------
-const LX = [250, 720, 1190, 1660], LT = [18.0, 17.35, 16.75, 16.2], LY = 760;
+const LX = [90, 800, 1200, 1660], LT = [18.0, 17.35, 16.75, 16.2], LY = 760;
 const lampK = (t, i) => 1 - E(t, LT[i], LT[i] + .75), mineK = t => (1 - E(t, 19.15, 20.15)) * (1 - .45 * sh2(t, 18.3, 18.6, 18.75, 19.1));
 const dark = t => (4 - LX.reduce((s, _, i) => s + lampK(t, i), 0)) / 4 * .55 + .45 * (1 - mineK(t));
 const street = plate(3000, 1800, -500, 250, 1, x => { const r = rng(21); x.fillStyle = vgrad(x, 520, FL, [[0, '#4a4866'], [1, '#2b2a48']]); x.fillRect(-500, 520, 3000, FL - 520); for (let i = 0; i < 15; i++) for (let j = 0; j < 44; j++) { x.fillStyle = `rgba(${r() < .5 ? '14,16,44' : '170,170,220'},${.04 + .09 * r()})`; x.beginPath(); x.roundRect(-500 + j * 72 + (i % 2) * 36, 524 + i * 52, 66, 46, 8); x.fill(); } x.fillStyle = '#5d5a7c'; x.fillRect(-500, 500, 3000, 30); x.fillStyle = 'rgba(190,205,250,.4)'; x.fillRect(-500, 498, 3000, 4);
@@ -536,8 +537,8 @@ const u7 = t => (R7.length - 1) * (.3 + .7 * tr(t, [[22.4, 0], [25.9, 1]].map(k 
 const S7 = [field7, { fn: (x, t) => { x.fillStyle = 'rgba(6,10,38,.3)'; x.fillRect(-650, -600, 2300, 3100); const u = u7(t); R7.forEach((p, i) => print(x, p[0], p[1], p[2], 1.0, i % 2 ? 1 : -1, .8 * clamp((u - .8 - i) * 1.5), 1, '26,24,48')); const m = at(R7, u); topMan(x, m[0], m[1], m[2] + .22 * Math.sin(t * 3.1), 1.85, 1, t * 5, .0); } }, { p: 1.2, fn: (x, t) => wind(x, t, 18, 900, -600, -500, 2300, 2900, -1200, '200,214,250', .26) }];
 const cam7 = t => { const m = at(R7, u7(t)), k = E(t, 22.9, 24.9); return cam(lerp(m[0], 625, k), lerp(m[1], 1000, k), lerp(1.7, .92, k) + .03 * seg(t, 24.9, 26.8)); };
 
-EMFIX([S1, S2, S3, S4, S5, S6, S7]);
 const SHOTS = [[0, 3.72, S1, cam1], [3.48, 7.3, S2, cam2], [7.08, 9.5, S3, cam3], [9.28, 13.75, S4, cam4], [13.45, 20.58, S5, cam5], [20.36, 22.7, S6, cam6], [22.46, DUR + 1, S7, cam7]];
+EMFIX(SHOTS);
 const GRADES = GR;
 
 // ================= generic reel frame (needs: DUR, SHOTS, CUES, HOOK, BIG, CREDIT, SRC, GRADES) =================
