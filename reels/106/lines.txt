@@ -1,0 +1,20 @@
+#const DUR = 46.55, CAPY = 1410;
+0-2 | عارف يعني إيه | Do you know what it means,
+3-9 | بنت في الزمن اللي احنا فيه ده | a girl, in these times of ours,
+10-15 | مش بتكلم شباب ومحافظة على نفسها | who does not chat with boys and guards herself?
+16-19 | دي تيجي يوم القيامة | On the Day of Resurrection she comes
+20-26 | من السبعة الذين يظلهم الله في ظله | among the seven whom Allah shades in His shade
+27-31 | يوم لا ظلّ إلا ظله | on the day there is no shade but His.
+32-38 | منهم إيه؟ شابّ نشأ في عبادة الله | Among them: a youth raised in the worship of Allah.
+39-44 | طيب وهي نشأت في عبادة الله | And she grew up worshipping Allah,
+45-49 | حفظت نفسها وحفظت على كرامتها | she guarded herself and her dignity,
+50-53 | وشرفها وعزّها وأبوها وأمها | her honour, and her father and mother.
+54-59 | كل ده يرفعها في الدنيا والآخرة | All of this raises her in this life and the next.
+60-63 | وقلتها مرة واثنين وثلاثة | I said it once, twice, three times,
+64-65 | وأقولها مية | and I will say it a hundred.
+66-69 | أقسم بالله لكل بنت | I swear by Allah to every girl:
+70-73 | ما في حد يستحق | no one is worth it,
+74-78 | اللي إنتِ تعصي ربنا عشانه | that you disobey your Lord for him.
+79-80 | والله العظيم | By Allah the Almighty,
+81-84 | ما في حد يستحق | no one is worth it,
+85-88 | اللي تفضحي أبوكي عشانه | that you shame your father for him.
