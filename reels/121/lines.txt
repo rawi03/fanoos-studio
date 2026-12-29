@@ -1,0 +1,55 @@
+#const DUR = 112.2, CAPY = 1410;
+0-2 | قال رجلٌ لعمر | A man said to Umar:
+3-7 | ما رأيتُ رجلًا خيرًا منك | I have never seen a man better than you.
+8-9 | فقال عمر | Umar said:
+10-13 | هل رأيتَ أبا بكر؟ | Did you see Abu Bakr?
+14-16 | فقال الرجل لا | The man said: No.
+17-18 | فقال عمر | Umar said:
+19-21 | لو قلتَ نعم | Had you said yes...
+23-26 | عمرُ رضي الله عنه | Umar, may Allah be pleased with him,
+27-30 | الذي عندما تولّى الخلافة | when he became caliph,
+31-33 | صعد إلى المنبر | went up the minbar
+34-38 | فوقف مكان أبي بكرٍ الصدّيق | and stood where Abu Bakr used to stand.
+39-43 | صمت قليلًا وقال في نفسه | He was silent, and said to himself:
+44-49 | ما كان الله ليراني أرى نفسي | Allah shall not see me think myself
+50-53 | أهلًا لمنزلة أبي بكر | worthy of Abu Bakr's place.
+54-55 | فنزل درجة | So he went down one step.
+56-60 | عمر الفاروق رضي الله عنه | Umar al-Faruq, may Allah be pleased with him.
+61-64 | الفاروق يقف على المنبر | Al-Faruq stands on the minbar
+65-66 | ويُصدر قرارًا | and gives a ruling.
+67-69 | تقوم امرأةٌ وتقول | A woman stands and says:
+70-74 | يا عمر ما عدلتَ بيننا | Umar, you have not been fair to us.
+75-76 | وتُقنعه بالحوار | She convinces him by discussion,
+77-80 | فيتراجع عمرُ عن قراره | and Umar takes back his ruling,
+81-83 | رضي الله عنه | may Allah be pleased with him,
+84-87 | ويقول قولوا أخطأ عمر | and says: Say, Umar was wrong
+88-89 | وأصابت امرأة | and a woman was right.
+90-91 | إدارةُ متناقضين | Managing two opposites
+92-96 | تحتاج إلى قوةٍ في الشخصية | needs a strong character:
+97-98 | الحزم واللين | firmness and gentleness.
+99-100 | وازنَ بينهما | He balanced the two.
+101-104 | أحدُ الأعراب أتى إلى | A Bedouin came to
+105-109 | عمر بن الخطاب وقال له | Umar ibn al-Khattab and said:
+110-114 | يا عمرَ الخير جُزيتَ الجنة | Good Umar, may Paradise be your reward,
+- | اكسُ@66.8-67.2 بُنيّاتي@67.2-67.7 وأمَّهنّه@67.7-68.3 | clothe my little girls and their mother.
+118-120 | أُقسم بالله لتفعلنّه | I swear by Allah you will do it.
+121-126 | وعمر بن الخطاب كان يحب الشعر | And Umar ibn al-Khattab loved poetry.
+127-132 | فقال عمر بن الخطاب للأعرابي ممازحًا | He said to the Bedouin, joking:
+133-137 | وإن لم أفعل يكون ماذا؟ | And if I do not, what then?
+138-140 | هو متشوّقٌ للشعر | He was eager for the verse.
+141-144 | فقال إذن أبا حفصٍ | He said: Then, Abu Hafs,
+145 | لأذهبنّه | I will leave.
+146-149 | فقال عمر وإن ذهبت | Umar said: And if you leave,
+150-151 | يكون ماذا؟ | what then?
+152-153 | فقال الأعرابي | The Bedouin said:
+154-156 | يكون عن حالي | About my state
+157 | لتُسألنّه | you will surely be asked,
+158-160 | يوم تكون الأعطيات | on a day when gifts...
+162-164 | وموقفُ المسؤول بينهنّه | and the one asked stands among them:
+165-167 | إمّا إلى نار | either to a Fire
+168-169 | وإمّا جنّة | or to a Paradise.
+170-171 | فبكى عمر | Umar wept,
+172-174 | وخلع رداءه الوحيد | and took off his only cloak,
+175-176 | وقال خذ | and said: Take it,
+177-178 | لذلك اليوم | for that day,
+179-180 | لا لشعرك | not for your poem.
