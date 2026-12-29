@@ -1,0 +1,43 @@
+#const DUR = 71.4, CAPY = 1410;
+0-6 | يقول: كلما استقمتُ مدةً على بعض الطاعات | He asks: whenever I hold to good deeds for a while,
+7-10 | أعودُ وأنزلُ من جديد | I go back down again.
+11-12 | ما السبيل؟ | What is the way?
+13-19 | لأن زي ما قلنا: الإنسان لا يستقيم | As we said, a person does not stay upright alone:
+20-21 | وَمَا تَشَاءُونَ | "And you do not will..."
+22-24 | لازم توقن بكده | You must be sure of this:
+25-31 | لأنك ما بتستقيمش إلا بالله عز وجل | you only stay upright by Allah.
+32-36 | فيبقى شيء من دائم الاستغاثة | So keep calling on Him, always.
+37-40 | انتو عارفين يا إخواننا | You know, brothers,
+41-42 | الاستغاثة بالله | calling on Allah for help
+43-45 | وده القدر المضمون | is the part you can count on.
+47-49 | ممكن أصلي كتير | I may pray a lot
+50-52 | وأقرأ قرآن كتير | and read a lot of Quran.
+53-57 | أنت مطالَب تعمل كده طبعًا | You are asked to do that, of course.
+58-65 | بس أجي أقول لك إن ده العمل الصالح | But I say: here are my good deeds,
+66-71 | وبعدين أجي عند الله عز وجل | then I come before Allah
+72-73 | فيكشف لي | and it is shown to me:
+74-77 | وَبَدَا لَهُم مِّنَ اللَّهِ | "There appeared to them from Allah..."
+83-88 | يعني إيه بدا؟ بيتكشف لك كده | What does "appeared" mean? It is uncovered,
+89-91 | بص، تبص تلاقي | and you look and find
+92-97 | الصلاة تقول: ده ما كانتش صلاة | the prayer was no real prayer,
+98-99 | ده ضايع | it was lost.
+101-102 | فعلًا اتظلمت؟ | Was I wronged?
+103-107 | لا يا رب، ما اتظلمتش | No, my Lord, I was not.
+108-109 | بص، الزكاة | Look at the zakah.
+110-114 | لا يا رب، ما اتظلمتش | No, my Lord, I was not wronged.
+115-116 | بص، الإخلاص | Look at the sincerity:
+117-121 | تلاقي ما فيش حاجة خالص | you find nothing pure there,
+122-125 | ما فيش حاجة خالص | nothing at all.
+126-129 | فالمعوَّل على إيه؟ المضمون | So what can be relied on for sure?
+130-134 | إن تكون دائمًا الاستعانة والاستغاثة | To be always seeking His help.
+135-136 | بنقول كتير | We often say
+137-141 | إن النبي عليه الصلاة والسلام | that the Prophet, peace be upon him,
+142-144 | كان وراه أُسود | had lions behind him
+145-147 | يفتحوا الدنيا كلها | who could open the whole world,
+148-151 | وكان يقف في الغزو | yet he would stand in battle
+152-155 | ويمد إيديه في السماء | and stretch out his hands to the sky
+156-158 | حتى يسقط رداؤه | until his cloak fell,
+159-161 | عليه الصلاة والسلام | peace be upon him:
+162-165 | إن تهلك هذه العصابة | "If this small band perishes,
+166-169 | فلن تُعبد في العالم | You will not be worshipped on earth."
+170-173 | هو ده القدر المضمون | That is the part you can count on.
