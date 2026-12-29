@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 180
     strategy:
       fail-fast: false
-      matrix: { i: [r0] }
+      matrix: { i: [q0,q1,q2,q3,q4,q5,q6,q7,q8,q9] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
