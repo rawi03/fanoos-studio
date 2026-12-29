@@ -1,0 +1,7 @@
+frames 552 expected 552
+jumps [(0.28, 3.32), (2.07, 1.24)]
+still_for_2s_at []
+dark 77.4
+audio_match 1.0
+length 11.7
+render_s 115 size 5843720
