@@ -1,0 +1,29 @@
+#const DUR = 70.1, CAPY = 1420;
+0-4 | ثلاثُ علاماتٍ إذا حدثت معك | Three signs: if they happen to you,
+5-10 | فاعلم أن الله يريدك أن تدعوه | know that Allah wants you to call on Him
+11-12 | كي يستجيب | so that He answers.
+13-17 | أولًا: يُغلق عليك بابُ الخلق | First: the door of people closes on you,
+18-21 | فتستوحش من التواصل معهم | and being in touch with them feels heavy.
+22-28 | وإذا تواصلتَ معهم يُبطئون في الرد عليك | When you do reach out, they are slow to answer.
+29-33 | ثانيًا: يُغلق عليك بابُ التدبير | Second: the door of planning closes on you.
+34-39 | فتفكّر وتفكّر وتفكّر في حلّ مسائلك | You think, and think, and think about your problems,
+40-43 | ولا تستطيع لها جوابًا | and find no answer.
+44-49 | ثالثًا: يُفتح عليك بابُ الخشوع والبكاء | Third: the door of humility and tears opens for you.
+50-54 | تظنّ أنك معيونٌ أو مسحور | You think it is the evil eye, or magic.
+55-59 | ولكنّ الموضوع أن الله تعالى | But the truth is that Allah
+60-62 | يكسر قساوةَ قلبك | is breaking the hardness of your heart.
+63-66 | فلمّا تحدث معك الأمور | So when these things happen to you,
+67-70 | قم الساعة ثنتين الفجر | get up at two in the morning,
+71-74 | قبل صلاة الفجر بساعة | an hour before the dawn prayer,
+75-77 | وتوضّأ، صلِّ ركعتين | make wudu, pray two rak'ahs,
+78-79 | قيامَ ليل | a night prayer.
+80-84 | وأمسك السبحة وكرّر قوله تعالى | Hold the beads and repeat His words:
+87-90 | أَمَّن@45.5-46.3 يُجِيبُ الْمُضْطَرَّ إِذَا دَعَاهُ | "Who answers the desperate one when he calls on Him
+91-92 | وَيَكْشِفُ السُّوءَ | and removes the harm?"
+93-97 | إلى أن تصل للمرة المئة | until you reach the hundredth time.
+98-100 | وحينما تصل إليها | And when you reach it,
+101-107 | قل: يا من يجيب المضطرَّ إذا دعاه | say: O You who answers the desperate one when he calls,
+109-110 | ويكشف السوء | and removes the harm,
+111-115 | اكشف عنّي ما أهمّني وأغمّني | take away what worries me and grieves me.
+116-120 | وأبشر بكشف الله تعالى لضرّك | And be glad: Allah will lift your harm
+121-123 | وإبداله لعسرك يُسرًا | and turn your hardship into ease.
