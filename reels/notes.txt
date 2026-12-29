@@ -1,0 +1,103 @@
+001 | وقرآن الفجر | Al-Isra 74-80 | 104.4 | شيئا spelling fixed
+002 | ما لكم؟ | Nuh 13-19 (not 20) | 44.8 | -
+004 | وإدبار النجوم | At-Tur 48-49 | 24.8 | -
+006 | نداء خفيا | Maryam 1-6 | 76.0 | long opening letters 0-17 s
+007 | 23.95 | سورة النمل: ١٩ | وقال is recited before رب, kept; أن heard in the repeat of أشكر; final nun faded short in source
+008 | 42.35 | سورة الإسراء: ٢٣–٢٤ | source ends mid-vowel at ارحمهما, left as planned
+009 | 27.8 | سورة الزمر: ٥٣ | -
+010 | 36.6 | سورة السجدة: ٥–٦ | -
+011 | هاتفك أم المصحف؟ | هجر القرآن | 41.7 | clean
+013 | رحمة في صورة ألم | الساعة الأولى في القبر | 83.9 | clean; only the living are drawn
+015 | أبي الذي سندني | دعاء للأب | 33.6 | voice ends 27.9, humming to 33.5 kept (last 5 s picture only)
+016 | ذكر واحد لا يتوقف | أثر عن ابن مسعود | 34.5 | ends after «إلا استغفروا لقائلها» (cut 33.83, 80 ms fade); word after «تبارك الله» (22.1-22.9) unclear, left out; no hand anywhere
+018 | نبئ عبادي | Al-Hijr 32-65 | 248.8 | وامضوا repeated at 245.5 (breath heard before it)
+019 | أغمض عينيك واستمع | unknown, no text | 20.0 | words not identified, transcriber heard "music"; source is cut at full loudness
+020 | 46.0 | سورة المعارج: ١٩–٢٧ | source cuts مأمون (ayah 28), ends after 27
+021 | قلبك بيد من؟ | التعلق بغير الله | 27.9 | «ولا بدّ نتعذّب قلبيًّا» judged (heard نتعذبنا)
+022 | 47.7 | سورة النمل: ٦٢ | -
+023 | 35.0 | سورة الواقعة: ١١–١٦ | source starts mid-word in والسابقون, reel starts at ayah 11
+024 | وتحسبونه هينا | An-Nur 15-16 | 23.95 | source cuts the last word of ayah 17 mid-vowel (no final nun), so the reel ends after ayah 16; starts at وتحسبونه; qultum is recited twice
+025 | حين تغلق الأبواب | ثلاث علامات (النمل ٦٢) | 70.1 | judged «يُبطئون في الرد» (heard يبدئون); 100 repetitions at 2 am is the speaker's own recipe, I know no hadith for it
+026 | ويضيق صدري | Ash-Shu'ara 13-15 | 40.4 | recite.py showed يقتلون twice; the sound shows one word, caption fixed. Light kept steady during Allah's words
+027 | 37.2 | سورة الزمر: ٢٩–٣٣ | audio opens with لا يعلمون (end of 39:29); أولئك repeated
+028 | وفي السماء رزقكم | Adh-Dhariyat 17-37 | 153.2 | repeats: إنه لحق, وقالت
+029 | 12.1 | سورة النازعات: ٤٠–٤١ | speaker opens with وخلاصة القول, shown white
+030 | تشكي وتقول صابر؟ | الصبر العادي والصبر الجميل (يوسف ١٨) | 28.6 | words judged from context: صابر (heard صبر), تشكي لفلان (heard تشكل فلان), أجره (heard أجر); source audio ends clean
+031 | لا تحكم على مستقبلك | البدايات (يوسف ١١١) | 39.6 | ayah text from quran.json; no prophet drawn (only sheep and a staff)
+032 | 55.2 | سورة النساء: ١٠٨–١٠٩ | first ya of يستخفون slightly clipped in source
+033 | رسالة لم تفتحها | هجر القرآن | 18.7 | first line is speech put in Allah's mouth (poetic saying, no known hadith); athar of Uthman shown as «يُروى»
+034 | تبغاها زوجة؟ | الناكح يريد العفاف | 33.2 | first word (0.0-0.5, heard "بها") unclear, caption shows only «تبغاها؟»; last word judged «يصير» (heard يصدر)
+035 | 51.5 | سورة الزمر: ٥٦–٥٩ | stops after ayah 59, أشهد أن محمدا dropped
+036 | موجة بعد موجة | الصبر | 22.3 | file ends loud right after «ستُفرج», rest of the sentence is cut in the source; «أظافير الخطوب» judged
+037 | بغير علم | Al-Hajj 3 | 13.45 | cut 0.3 s of a preview burst before the real start
+038 | وجلت قلوبهم | Al-Anfal 2 | 32.4 | first 4.9 s of the clip are only wind noise, cut; repeats captioned from sound matching
+039 | خايف من إيه؟ | حي قيوم | 37.7 | judged: «قلقان» (heard فأنت الآن / الآن), «بكرة» (heard مكره), «فارجُه هو» (heard فرجه هو); echo/voice runs to the end of the file
+040 | فبأي آلاء ربكما تكذبان | Ar-Rahman 11-16 | 48.2 | starts at «فيها»
+041 | هذا القرآن مهجورا | Al-Furqan 27-31 | 65.4 | -
+042 | يا ليت قومي يعلمون | Ya-Sin 23-27 | 60.4 | plan's green orchard gate changed to a plain working farm, so it cannot read as Paradise
+043 | وتكلمنا أيديهم | Ya-Sin 65-66 | 26.8 | source audio stops hard 0.2 s after the final noon is released (word complete, echo cut)
+046 | يا بني | Luqman 17-20 | 62.75 | recitation stops inside ayah 20 at «وباطنة» (natural pause)
+047 | سمعت الأذان ولم تقم | الأذان | 48.3 | speaker puts words in Allah's mouth («هذه يدي… صافحني، ضع يدك في يدي»): captions carry it, no hand is drawn; judged «هذه يدي» (heard يدك); left out as unclear: 25.6-26.4, 30.2-31.3, 37.7-37.9, 40.3-46.3 (last sentence); file ends loud
+048 | الشيطان يعدكم الفقر | Al-Baqarah 268-271 | 83.6 | clip starts inside 268
+049 | هلك عني سلطانيه | Al-Haqqah 27-32 | 60.5 | -
+050 | أبكي عند بابك | مناجاة (نشيد) | 27.8 | ends after «الله، يا الله» (cut 27.02, 0.2 s fade; the third repeat runs past the end of the file)
+051 | رب ارجعون | Al-Mu'minun 99-100 | 32 | -
+052 | أخاك أخاك | talk: a true brother | 44.9 | unclear words left out: «ومحل ...» (27.1), «ويضع/ويطوي السيئات» (30.7-32.2); «ضعف فأسند», «عضيد» are corrections; source ends at speaking level
+053 | في مقام أمين | Ad-Dukhan 51-56 | 40.2 | plain travellers' house in a snowstorm, no garden, nothing for «حور عين»
+054 | عملا صالحا وآخر سيئا | At-Tawbah 102-105 | 76.7 | only givers on «خذ/وصل عليهم», only work on «فسيرى الله»
+056 | من راق | Al-Qiyamah 26-40 | 88.1 | 75:37 taken from the whole-clip transcript (piece transcript unclear)
+058 | وقد خلقكم أطوارا | Nuh 13-16 | 44.9 | 6-14 s captioned as a repeat of 71:13 (whole transcript + sound comparison), end of that repeat not certain
+060 | كم لبثتم | Al-Muminun 106-114 | 109.8 | 39-46 s and 69-72 s: he repeats; «العادين» held on screen through a second short sound at 97.4-99.4 s (piece transcript hears only the end of the word)
+062 | يضيق صدرك | Al-Hijr 97-98 | 26.2 | redone without any person (gorge, valley, empty rugs)
+063 | لا تزغ قلوبنا | Al Imran 8-9 | 39.8 | soft background hiss after the last word until the source ends
+065 | وإن تعدوا نعمت الله | Ibrahim 34-36 (starts at وآتاكم, no 37) | 74.2 | -
+066 | وتركنا يوسف | Yusuf 16-17 (no 18) | 45.2 | repeats: وتركنا يوسف, فأكله الذئب
+067 | بحثت عن السعادة | Ta-Ha 124-126, story | 77.7 | «وبحور وأماكن», «متضايق» corrected; first word at full level
+068 | ما يلفظ من قول | Qaf 16-18 | 28.2 | first word: transcript heard only «قد» (p .62), voice near full level within 0.1 s; hard cut at 20.3
+069 | يوم تشهد عليهم | An-Nur 24-25 | 31.2 | -
+073 | في ستة أيام | As-Sajdah 4 to «ولا شفيع» (basmala first) | 27.3 | clip ends before «أفلا تتذكرون», at a natural pause
+074 | ولو كانوا لا يبصرون | Yunus 43 (from «أفأنت») - 44 | 19.3 | -
+076 | ثقافة الانفصال | parting with grace, 2:237 | 38.9 | unclear words left out at 16.6-17.3 and one verb after «ويبدأ الشيطان» (21.9-22.5); hum faded
+077 | طالب بعقل حر | free mind, 3:151 | 53.0 | heard «سألقي» (8:12 wording) but the rest is 3:151, caption shows 3:151; hum faded
+078 | أخرجنا منها | Al-Muminun 106-108 | 34.1 | -
+079 | مستعجل على إيه | why the hurry, 17:11, 28:14 | 96.4 | «أمال هتكمل», «رايقة» corrected
+080 | يعبد الله على حرف | Al-Hajj 11-13 | 45.0 | -
+081 | لا تستعز بغني | poem | 46.6 | first word shown as «لا» (heard «ألا»)
+082 | أستقيم ثم أعود | asking Allah for help, 81:29, 39:47 | 71.4 | unclear at 29.8-32 left out; hadith of Badr (Muslim) quoted as spoken
+083 | لو كنت مكاني | joke | 10.1 | one unclear sound at 7.4-7.6
+084 | لا علم يؤخذ بسرعة | al-Zuhri saying | 30.45 | source is cut in the middle of the next sentence; ended at «العلم طويل»
+085 | لا تقذفها | do not slander | 34.95 | -
+086 | ليست أمرا معيبا | marriage and children | 14.6 | «الزواج» corrected from «الزوائد»; stray sound after 14.7 cut
+087 | إياك والكبر | pride | 83.2 | «لإخراجه من الجنة», «عذبته» corrected; last word «محسنة» as heard
+088 | كله ضايع | do not hide in the crowd, 50:30, 15:49-50, 33:30 | 67.75 | 33:30 shown in Hafs wording; two unclear words left out
+089 | لو كشف لك الغيب | talk: accepting what Allah chose, tawhid, not fearing people | 41.1 | voice ends ~37.2, hum bed runs to 41.1 and was kept whole; first word starts at full level in the source
+090 | أعدائي أربعة | أبيات إبليس والدنيا ونفسي والهوى | 16.4 | -
+091 | لو كان حبك صادقا | أبيات تعصي الإله | 15.7 | -
+092 | قبورنا تبنى | أبيات التوبة | 9.2 | -
+093 | أثقل من ٩٩ سجلا | حديث البطاقة | 136 | «أفلا أخبر به الناس» corrected from transcript «أفنا»; «كتبتي» from «كتبت»
+094 | أين الملوك؟ | يا دنيا أين أنهارك | 30.6 | captions 18.5-29.5 from the second listen; «ويقول…وعبدوا غيري» is presented as a saying of Allah: source not known to me, not confirmed
+095 | تتكبر على ماذا؟ | الكبر | 22.6 | speaker name from the file name (Othman Al-Khamees)
+096 | لغة القرآن | اللغة العربية | 29.5 | the report about Zayd: speaker says «العبرية» (the usual narration says Syriac / the script of the Jews); I kept his word
+097 | يحسن إليك | تأمل في الستر والنعم (لهجة مصرية) | 33.3 | «ففضل» corrected from «ففرض»; the lecture starts mid-story; the file title says Allahumma innaka afuwwun but the talk is about gratitude
+098 | كم بقي من أجرك؟ | لا تفسد أجرك بكثرة التسخط (يوسف ٨٦) | 15.1 | words at 13.06-13.72 («فيما بأودى» in transcript) unclear, left out of caption
+099 | نجني من نفسي | دعاء | 29.4 | -
+100 | الصمت قوة | كظم الغضب وأبيات الشافعي | 36 | poem as the speaker says it: «الجدال» (usual text «الجواب») and «يُرمى» (usual «يُخسى»)
+101 | من لزم الاستغفار | الاستغفار | 44.2 | narration weak: «رُوي» in the caption, but the speaker says «الرسول ﷺ قال»
+103 | أستغفر الله | ذكر | 23.4 | 8 repeats; 5, 6, 7 with «العظيم»
+104 | صبرت على الحجاب | الحجاب في الحر (لهجة مصرية) | 35.1 | left out: 7.98-8.46 (who said it), 19.0-20.24, 27.54-27.84, 31.58-32.84
+105 | لوحدك | talk: get used to walking alone | 12.6 | «هنتونّس» heard as «حنتومس», corrected from context
+106 | ما في حد يستحق | advice to girls, seven in the shade | 46.55 | lure changed to a dull hook from the side
+107 | لا تسمع ولا تتكلم | deaf woman, بلغوا عني ولو آية | 38.6 | transcript «تسعى» read as «تسعة»; «ونعمل القرآن» read as «ونعمة القرآن»; cut before a new sound at 38.7
+108 | قبل أن تضغط | sharing sins (16:25, 29:13, 36:12, 33:70) | 172.6 | speaker quotes 16:25 partly; hum tail faded
+110 | ففروا إلى الله | verbs of haste (67:15 62:9-10 3:133 57:21 51:50) | 103.5 | opening is «فروا» without فـ; natural echo tail kept
+111 | ما قتل ولا سرق | the proud walk (17:37) | 126.3 | -
+113 | قبل أن تنفجر | إذا غضبت فاسكت (hadith) | 16.7 | words at 9.6-10.0 s and 10.85-11.2 s unclear, not captioned; hadith chain (Musnad Ahmad) has a disputed narrator, no source shown
+114 | حين ينطفئ الضوء | dua against showing off | 12.15 | hadith wording is the speaker's; not graded
+116 | بيت لا نرتاح فيه | Al-Baqarah at home | 129.2 | names of sheikhs and places unclear, left out; also words at 26.4-27.0, 38.4-41.5, 71.6, 73.8-75.2, 83.8, 88.4-90
+118 | صالحون لكن | cleanliness | 20.3 | hadith as quoted, not graded
+119 | قام يهرول إليه | Talhah and Kab | 36.9 | «ينساها» read from context
+120 | كلامه شوك | الألد الخصم | 37.9 | words at 21.3-23.4 unclear, not captioned; last word «جوّاظ» heard as «جواب»
+121 | نزل درجة | Umar firmness and gentleness | 112.2 | words at 12.0-13.2 and 96.1 unclear; stories of the woman and of the Bedouin's poem are of weak or unproven chain
+122 | كم تأخذ الصلاة؟ | 50 minutes of 24 hours | 40.5 | ends after «لله» 40.06, 0.3 s of hum faded
+123 | كل خطوة بسنة | Friday hadith | 28.6 | opens on old prints in many directions (no single walker appears) while the Prophet is mentioned; speaker says كانت كل خطوة, shown as said
+124 | أي هؤلاء أنت؟ | Farewell Pilgrimage hadith | 22.4 | -
