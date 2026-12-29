@@ -1,0 +1,18 @@
+name: relisten
+on:
+  push:
+    branches: [main]
+    paths: ['requests/relisten-*']
+permissions: { contents: write }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q faster-whisper numpy
+      - run: |
+          F=$(ls -t requests/relisten-* | sort -V | tail -1); python tools/relisten.py $F /tmp/r
+          U="https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git"; mkdir /tmp/o; cd /tmp/o; git init -q; git checkout -q -b relisten; cp /tmp/r/* .; git add -A; git -c user.name=fanoos-bot -c user.email=bot@users.noreply.github.com commit -qm words; git push -qf "$U" relisten
