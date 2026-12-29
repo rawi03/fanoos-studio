@@ -1,0 +1,27 @@
+#const DUR = 77.7, CAPY = 1410;
+1-4 | رَبِّ لِمَ حَشَرْتَنِي أَعْمَىٰ | Lord, why have You raised me blind,
+5-7 | وَقَدْ كُنتُ بَصِيرًا | when I used to see?
+8-9 | تعرفوا شو؟ | You know what?
+10-14 | أنا دوّرت كثير على السعادة | I looked so hard for happiness
+- | وراحةِ@11.02-11.42 البال@11.42-11.8 | and peace of mind.
+18-20 | من وين تيجي؟ | Where does it come from?
+21-26 | قلت يمكن تيجي من سيارة فخمة | I said maybe from a fancy car.
+27-28 | اشتريت وانبسطت | I bought one and was happy.
+29-32 | يومين، بعدين صارت عادية | Two days later it was ordinary.
+33-38 | قلت يمكن تيجي من الأواعي والماركات | I said maybe from clothes and brands.
+39-41 | لبست أحدث إشي | I wore the newest thing
+42-45 | بس الفرحة ما طوّلت | but the joy did not last.
+46-48 | قلت خلّيني أسافر | I said let me travel.
+49-53 | شفت بلاد وبحور وأماكن حلوة | I saw countries, seas, lovely places.
+54-56 | بس لما رجعت | But when I came back
+- | رجعت@35.9-36.9 متضايق@36.92-37.54 أكثر@37.54-37.9 من@37.9-38.06 أول@38.06-38.52 يوم@38.52-38.95 | I felt worse than on day one.
+64-65 | أنا بغرفتي | In my room
+66-67 | شغّلت الراديو | I turned on the radio
+68-69 | سمعت هالآية | and heard this ayah:
+70-73 | وَمَنْ أَعْرَضَ عَن ذِكْرِي | Whoever turns away from My reminder
+74-77 | فَإِنَّ لَهُ مَعِيشَةً ضَنكًا | will have a life squeezed tight,
+78-81 | وَنَحْشُرُهُ يَوْمَ الْقِيَٰمَةِ أَعْمَىٰ | and We will raise him blind that Day.
+82-86 | قَالَ رَبِّ لِمَ حَشَرْتَنِي أَعْمَىٰ | He will say: Lord, why raise me blind
+87-89 | وَقَدْ كُنتُ بَصِيرًا | when I used to see?
+90-94 | قَالَ كَذَٰلِكَ أَتَتْكَ ءَايَٰتُنَا فَنَسِيتَهَا | So it is: Our signs came and you forgot them,
+95-97 | وَكَذَٰلِكَ الْيَوْمَ تُنسَىٰ | and so today you are forgotten.
