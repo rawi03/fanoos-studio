@@ -1,7 +1,7 @@
 frames 3090 expected 3090
-jumps [(45.23, 1.9)]
+jumps []
 still_for_2s_at []
 dark 103.9
 audio_match 1.0
 length 54.0
-render_s 690 size 45264563
+render_s 796 size 45251849
