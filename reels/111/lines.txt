@@ -1,0 +1,61 @@
+#const DUR = 126.3, CAPY = 1410;
+0-7 | فيه رجلٌ للحين يغوص في الأرض في هاللحظة | There is a man still sinking into the earth, right now,
+8-13 | وما راح يوقف لين تقوم الساعة | and he will not stop until the Hour comes.
+14-18 | الحديث ما ذكر أنه قتل | The hadith does not say he killed,
+19-21 | ولا أنه سرق | or that he stole.
+22-25 | ذكر شيء واحد بس | It mentions only one thing:
+26 | مِشيته | his walk.
+27-30 | وش كان في هالمِشية؟ | What was in that walk?
+31-36 | وهل ممكن تكون في مِشيتك أنت؟ | And could it be in yours?
+37-41 | النبي صلى الله عليه وسلم | The Prophet, peace be upon him,
+42-47 | أخبرنا عن رجلٍ يمشي في حُلّة | told us of a man walking in fine clothes,
+48-49 | مُسرِّحٍ شعرَه | his hair combed,
+50-53 | معجبٍ بثيابه ومعجبٍ بنفسه | pleased with his clothes and with himself.
+54-55 | يمشي متبخترًا | He strutted along,
+56-59 | يجرّ ثوبه وراه خيلاء | dragging his robe behind him in pride.
+60-63 | وفجأة خسف الله به | And suddenly Allah made the earth take him.
+64-68 | قال صلى الله عليه وسلم | He said, peace be upon him:
+69-72 | فهو يتجلجل في الأرض | so he keeps sinking into the earth
+73-75 | إلى يوم القيامة | until the Day of Resurrection.
+76 | يتجلجل | "Yatajaljal":
+77-80 | يعني يغوص فيها ويضطرب | he sinks into it, shaking.
+81-82 | يمكن تقول | You may say:
+83-89 | أنا ما ألبس فخم ولا أمشي كذا | I do not dress fancy or walk like that.
+90-94 | طيب الكِبر هو الثوب الحلو؟ | So is arrogance a nice robe?
+95-99 | قال صلى الله عليه وسلم | He said, peace be upon him:
+100-106 | لا يدخل الجنة من كان في قلبه | No one enters Paradise who has in his heart
+107-110 | مثقالُ ذرةٍ من كِبر | an atom's weight of arrogance.
+111-112 | فقال رجل | A man said:
+113-119 | إن الرجل يحب أن يكون ثوبه حسنًا | A man likes his clothes to be good
+120-121 | ونعلُه حسنة | and his shoes to be good.
+122-127 | قال إن الله جميلٌ يحب الجمال | He said: Allah is beautiful and loves beauty.
+128-132 | الكِبرُ بَطَرُ الحقِّ وغَمْطُ الناس | Arrogance is rejecting truth and belittling people.
+133-136 | الكِبر مو في الثوب | Arrogance is not in the robe,
+137-139 | الكِبر في القلب | arrogance is in the heart,
+140-141 | وله علامتين | and it has two signs.
+142-143 | بَطَر الحق | Rejecting the truth:
+144-149 | إنك تدري إنك غلطان وتكمّل الجدال | you know you are wrong and keep arguing,
+150-156 | أو يجيك الحق من أصغر منك فتردّه | or truth comes from someone younger and you refuse it.
+157-158 | غَمْط الناس | Belittling people:
+159-165 | إنك تمرّ على العامل كأنه مو موجود | you pass the worker as if he is not there.
+166-167 | تتكبّر بإيش؟ | What are you proud of?
+168-170 | بمالٍ ما خلقته؟ | Money you did not create?
+171-174 | بصحةٍ تروح في ليلة؟ | Health that can go in a night?
+175-178 | بعلمٍ نسيت من علّمك؟ | Knowledge, forgetting who taught you?
+179-183 | والنبي صلى الله عليه وسلم | And the Prophet, peace be upon him,
+184-188 | ما قال جبل من الكِبر | did not say a mountain of arrogance,
+189-191 | قال مثقال ذرة | he said an atom's weight.
+192-195 | فوش كان في مِشيته؟ | So what was in his walk?
+196-199 | مو الثوب شاف نفسه | Not the robe: he saw himself
+200-202 | ونسي من عطاه | and forgot who gave it to him.
+203-205 | والله تعالى يقول | And Allah says:
+206-210 | وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا | Do not walk on the earth in arrogance;
+211-214 | إِنَّكَ لَن تَخْرِقَ الْأَرْضَ | you will never pierce the earth
+215-218 | وَلَن تَبْلُغَ الْجِبَالَ طُولًا | nor reach the mountains in height.
+219-221 | أما الطريق لفوق | As for the way up,
+222-224 | فيبدأ من تحت | it starts from below.
+225-229 | قال صلى الله عليه وسلم | He said, peace be upon him:
+230-236 | وما تواضع أحدٌ لله إلا رفعه الله | No one humbles himself for Allah but Allah raises him.
+237-241 | نفس الأرض اللي بلعت المتكبّر | The same earth that swallowed the arrogant,
+242-246 | يحطّ عليها المتواضع جبهته لله | the humble one lays his forehead on it for Allah,
+247-248 | فيرفعه الله | and Allah raises him.
