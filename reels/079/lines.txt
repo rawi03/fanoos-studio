@@ -1,0 +1,48 @@
+#const DUR = 96.4, CAPY = 1410;
+0-3 | انت مستعجل على إيه؟ | What are you in such a hurry for?
+4-5 | مستعجل تنجح؟ | In a hurry to succeed?
+6-8 | مستعجل تعمل فلوس؟ | To make money?
+9-11 | مستعجل تبقى مشهور؟ | To be famous?
+12-13 | مستعجل توصل؟ | To arrive?
+14-15 | طيب، وبعدين؟ | Fine. And then?
+16-23 | مين قالك إن أسرع واحد هو أنجح واحد؟ | Who said the fastest is the most successful?
+24-25 | ربنا بيقول | Our Lord says:
+26-28 | وَكَانَ الْإِنسَٰنُ عَجُولًا | "Man is ever in haste."
+29-34 | احنا عندنا هوس بسرعة إغلاق الملفات | We are obsessed with closing every file fast.
+35-37 | عايزين نقفل ونخلّص | We want to shut it and be done.
+38-43 | ربنا بيربّينا إن جزء من الحياة | Allah teaches us that part of life
+44-47 | إن الملفات تظل مفتوحة | is that some files stay open.
+48-50 | النضج محتاج وقت | Ripeness needs time,
+51-55 | عشان قدراتك وإمكانياتك تنضج وتستوي | so your abilities can ripen and settle.
+56-60 | مش ممكن بتحصل مرة واحدة | It cannot happen all at once.
+61-65 | ربنا بيقول على سيدنا موسى | Allah says about our master Musa:
+66-69 | وَلَمَّا بَلَغَ أَشُدَّهُ وَاسْتَوَىٰ | "When he reached full strength and maturity,
+70-72 | ءَاتَيْنَٰهُ حُكْمًا وَعِلْمًا | We gave him wisdom and knowledge.
+73-75 | وَكَذَٰلِكَ نَجْزِي الْمُحْسِنِينَ | So We reward those who do good."
+76-78 | لو ربنا بيحبك | If Allah loves you,
+79-81 | يكبّرك من جوّه | He grows you from inside
+82-86 | قبل ما يكبّرك من برّه | before He grows you outside.
+87-93 | لأن الفلوس لو جت قبل ما تنضج | If money comes before you are ripe,
+94-98 | ممكن بدل ما ترفعك تضيّعك | it may ruin you instead of raising you.
+99-102 | والشهرة لو سبقت حكمتك | If fame gets ahead of your wisdom,
+103-107 | ممكن بدل ما تخدمك تستهلكك | it may use you up instead of serving you.
+108-111 | مش كل تأخير تعطيل | Not every delay is a block.
+112-114 | أحيانًا بيكون إعداد | Sometimes it is preparation.
+115-120 | يوسف ما خرجش من السجن للقصر | Yusuf did not go straight from prison to palace.
+121-125 | كان لازم يكون في رحلة | There had to be a journey.
+126-130 | موسى ما خرجش من مصر | Musa did not leave Egypt
+131-133 | ورجع نبي فجأة | and return a prophet overnight.
+134-138 | كان لازم يكون في رحلة | There had to be a journey.
+139-143 | انت ليه عايز تختصر الرحلة؟ | Why do you want to cut the journey short?
+144-149 | انت ليه عايز تحرق الفيلم بدري؟ | Why burn through the film so early?
+150-151 | استمتع بالرحلة | Enjoy the journey.
+152-157 | مش لازم تعمل فلوس وانت صغير | You need not be rich while young,
+158-164 | مش لازم تحقق كل أحلامك قبل التلاتين | or reach every dream before thirty.
+165-167 | لو خلص الفيلم | If the film is over,
+168-171 | أمال هتكمّل حياتك إزاي؟ | how will you live the rest?
+172-173 | كمّل الرحلة | Carry on the journey.
+174-179 | طلّع أحسن ما عندك وسلّم لله | Give your best and leave it to Allah.
+180-182 | علشان تسليم لله | Trust in Allah
+183 | وإحسان | and doing it well:
+184-185 | نجاح أكيد | sure success,
+186-189 | وانت روحك هادية رايقة | with a calm, clear soul.
