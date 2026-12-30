@@ -1,0 +1,36 @@
+name: fast
+on:
+  push:
+    branches: [main]
+    paths: ['requests/fast-*']
+permissions: { contents: write }
+env: { N: 10 }
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: true, matrix: { i: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && sh style/glow-line/tools/setup.sh
+      - run: |
+          R=$(cat $(ls -t requests/fast-* | sort -V | tail -1)); D="$PWD/reels/$R"; [ -d "$D/fonts" ] || cp -r style/glow-line/engine/fonts "$D/"
+          python3 tools/part.py "$D" ${{ matrix.i }} $N
+          (cd ~/lemo-opuscar && node core/render/video.mjs "$D" --fps 60 --workers "$(nproc)" --size 1080x1920 --out /tmp/p_${{ matrix.i }}.mp4)
+      - uses: actions/upload-artifact@v4
+        with: { name: 'p${{ matrix.i }}', path: '/tmp/p_*.mp4', compression-level: 0 }
+  join:
+    needs: part
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/parts, merge-multiple: true }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy
+          R=$(cat $(ls -t requests/fast-* | sort -V | tail -1)); D="$PWD/reels/$R"
+          for i in $(seq 0 $((N-1))); do echo "file /tmp/parts/p_$i.mp4"; done > /tmp/l; ffmpeg -v error -f concat -safe 0 -i /tmp/l -c copy "$D/raw.mp4"
+          mkdir -p /tmp/v; sh tools/finish_reel.sh "$D" /tmp/v/video.mp4 /tmp/v/check.txt; cat /tmp/v/check.txt; cp "$D/cover.jpg" "$D/caption.txt" /tmp/v/
+          U="https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git"; mkdir /tmp/o; cd /tmp/o; git init -q; git checkout -q -b "fast-$R"; cp /tmp/v/* .; git add -A; git -c user.name=fanoos-bot -c user.email=bot@users.noreply.github.com commit -qm "$R"; git push -qf "$U" "fast-$R"
