@@ -1,0 +1,6 @@
+#const DUR = 10.1, CAPY = 1410;
+0-2 | أنا لو مكانك... | "If I were you..."
+3-5 | أنت لو مكاني | If you were me,
+- | ما@4.22-4.4 كنتش@4.4-4.68 عرفت@4.68-4.98 | you would not have managed
+8-11 | تقف على رجليك تاني | to stand on your feet again.
+12-14 | اسمعها تاني بقى | Now hear it again.
