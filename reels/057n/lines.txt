@@ -1,0 +1,9 @@
+#const DUR = 18.9, CAPY = 1440;
+0-4 | قال صلى الله عليه وسلم | The Prophet, peace be upon him, said:
+5-9 | دينارٌ أنفقتَه في سبيلِ الله | A dinar you spend in the way of Allah,
+10-13 | ودينارٌ أنفقتَه في رقبة | a dinar you spend to free a slave,
+14-18 | ودينارٌ تصدّقتَ به على مسكين | a dinar you give to someone in need,
+19-22 | ودينارٌ أنفقتَه على أهلك | and a dinar you spend on your family:
+23 | أعظمُها أجرًا@13.86-14.62 الذي@14.62-15.22 | the greatest of them in reward
+25-27 | أنفقتَه على أهلك | is the one you spend on your family.
+28-29 | رواه مسلم | Reported by Muslim
