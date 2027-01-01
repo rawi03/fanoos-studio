@@ -1,0 +1,5 @@
+#const DUR = 9.2, CAPY = 1450;
+0-1 | قبورُنا تُبنى | Our graves are being built,
+2-4 | ونحن ما تُبنا | and we have not repented.
+5-7 | يا ليتنا تُبنا | If only we would repent
+8-11 | من قبلِ أن تُبنى | before they are built.
