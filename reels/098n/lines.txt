@@ -1,0 +1,13 @@
+#const DUR = 15.1, CAPY = 1450;
+0-2 | لا تُفسِد أجرَك | Do not ruin your reward
+3-5 | في التعب والمشقة | for your toil and hardship
+6-7 | بكثرة التسخّط | by constant grumbling,
+8-11 | فإن التسخّط يُذهب الأجر | for grumbling takes the reward away.
+12-13 | لا تتسخّط | Do not grumble.
+14-15 | اصبر واحتسب | Be patient and hope for the reward.
+16-20 | احتسب اجعلها عند الله خلاص | Seek its reward, leave it with Allah,
+21 | احتسب | and hope for the reward.
+22-25 | لا تشتكي ولا تتسخّط | No complaining, no grumbling.
+26-32 | قل: «إِنَّمَا أَشْكُواْ بَثِّي وَحُزْنِي إِلَى اللَّهِ» | Say: "I take my pain and grief only to Allah."
+33-35 | هذا في الحزن | That was said of grief...
+38-39 | التعب والمشقة | ...toil and hardship
