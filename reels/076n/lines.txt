@@ -1,0 +1,22 @@
+#const DUR = 38.9, CAPY = 1410;
+0-2 | في ثقافة الانفصال | On the culture of parting:
+3-9 | إذا انفصلت أنا وإياك شركةً في التجارة | if you and I end a business partnership,
+10-12 | انفصلنا، ماذا يحصل؟ | we part. What happens?
+13-16 | وَلَا تَنسَوُاْ الْفَضْلَ بَيْنَكُمْ | Do not forget the grace between you.
+17-20 | في ذاكرةٌ إيجابيةٌ بيننا | We share good memories,
+21-25 | يجب أن نفعّلها وقت الانفصال | and parting is the time to wake them.
+26-30 | الناس اليوم معتادة على ماذا؟ | What are people used to today?
+31-36 | إذا اختلفنا أتذكر فقط مواقفك السلبية | If we differ, I recall only your bad moments:
+37-39 | ترى سوّى كذا | "Look, he did this..."
+44-48 | حتى الأشياء التي كانت تحتمل | Even things that could be read well,
+49-56 | أقول: لا، ترى كان يقصد فيها شيء ثاني | I say: no, he meant something else.
+57-58 | ويبدأ الشيطان | And Shaytan begins
+61-63 | كل أعمالك السيئة | with every bad thing you did.
+64-70 | في حين القرآن يرفض ذلك ويقول: لا | But the Quran refuses that and says: no,
+71-76 | لا، يجب أن تفعّل الذاكرة الإيجابية | wake the good memories instead.
+77-82 | كل ما فعلناه من فضلٍ بيننا | Every kindness we shared,
+83-86 | استحضره في هذه اللحظة | bring it to mind now,
+87-89 | في لحظة الانفصال | at the moment of parting.
+90-94 | سواءٌ شراكات تجارة، في الزواج | In trade, in marriage,
+95-99 | في أي شراكةٍ من الشراكات | in any partnership at all.
+100-104 | الانفصال له ثقافةٌ في الإسلام | Parting has its own culture in Islam.
