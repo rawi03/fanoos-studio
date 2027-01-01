@@ -1,0 +1,12 @@
+#const DUR = 29.4, CAPY = 1450;
+0-4 | يا ربِّ نجِّني من نفسي | My Lord, save me from myself,
+5-7 | ومن ثِقَل أفكاري | from the weight of my thoughts,
+8-13 | ومن قلقٍ لا يهدأ في صدري | from a worry that never rests in my chest.
+14-16 | اهدِني حين أتيه | Guide me when I am lost,
+17-19 | وخفِّف عن صدري | and lift from my chest
+20-23 | حِملًا لا أستطيع حمله | a load I cannot carry.
+24-28 | اللهم إني لا أُحسن التدبير | O Allah, I do not plan well,
+29-32 | فدبِّر لي أمري برحمتك | so arrange my affairs by Your mercy,
+33-38 | واختر لي ما فيه خيرٌ لي | and choose for me what is good for me.
+39-42 | وطمئنّي بما تراه لي | Give me peace with what You see for me,
+43-46 | لا بما أراه أنا | not with what I see.
