@@ -1,0 +1,18 @@
+#const DUR = 41.7, CAPY = 1420;
+0-4 | قال له: واعلم يا بُنيّ | He told him: Know, my son,
+5-8 | أنه لا يهجر القرآن | that no one abandons the Quran
+9-13 | إلا من هان على الله | except one who has become worthless to Allah.
+14-20 | واعلم يا بُنيّ أنه لا يهجر القرآن | Know, my son, no one abandons the Quran
+21-25 | إلا من هان على الله | except one who has become worthless to Allah.
+26-32 | تريد أن تعرف مقامك عند الله تعالى | Do you want to know your place with Allah,
+33-34 | وقيمتك عنده؟ | and your worth to Him?
+35-38 | فانظر القرآن في حياتك | Then look at the Quran in your life.
+39-42 | إن الله سبحانه وتعالى | Allah, glorified and exalted,
+43-45 | جعلك مرتبطًا بكتابه | has tied you to His Book.
+46-48 | لا يمرّ عليك | Not one
+49-50 | ليلُك ونهارُك | night or day should pass you
+51-54 | إلا وأنت مصاحبٌ له | without it as your companion:
+55-56 | تلاوةً، تدبّرًا | in recitation, in reflection,
+57-58 | قراءةً، وِردًا | in reading, in a daily portion.
+59-60 | فاعلم أنك | Then know that you
+61-63 | شيءٌ عند الله | mean something to Allah.
