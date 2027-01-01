@@ -1,0 +1,20 @@
+#const DUR = 38.6, CAPY = 1410;
+0-6 | أنا ما أستطيع أكمل هذه الحلقة أصلًا | I cannot even finish this episode.
+7-12 | من أول ما واجهت هذه الإنسانة | From the moment I met this woman,
+13-14 | تشعر بالخجل | you feel ashamed.
+15-17 | كلنا نشعر بالخجل | All of us feel ashamed.
+18-23 | النبي صلى الله عليه وسلم يقول | The Prophet, peace be upon him, says:
+24-27 | بلّغوا عني ولو آية | Convey from me, even one verse.
+- | ونسمع@13.2-13.9 ونتكلم@13.9-14.6 ونرى@14.6-15.2 | We hear, we speak, we see,
+31-37 | والله سبحانه وتعالى أعطانا من النعم الكثيرة | and Allah has given us so many blessings.
+38-42 | وهي لا تسمع ولا تتكلم | And she neither hears nor speaks,
+- | وتقول@19.7-20.2 أسلم@20.2-20.7 على@20.7-20.8 يديها@20.8-21.4 تسعة@21.4-22.0 | and says nine embraced Islam through her.
+48-52 | هو الآن تحاول أن تقرأ | Now she tries to read;
+53-55 | تقول لا أستطيع | she says: I cannot.
+56-58 | ولكن تقرأ تقول | Yet she reads, she says:
+59-63 | أعوذ بالله من الشيطان الرجيم | I seek refuge in Allah from the accursed Satan.
+64-67 | بسم الله الرحمن الرحيم | In the name of Allah, the Most Merciful.
+68-70 | ونحن المصاحف أمامنا | And we have the mushafs before us,
+- | ونعمة@32.3-33.0 القرآن@33.0-33.4 | and the blessing of the Quran,
+- | ونعمة@33.4-34.3 هداية@34.3-35.5 القرآن@35.5-36.1 | the blessing of its guidance,
+76-78 | وحياة مع القرآن | and a life with the Quran.
