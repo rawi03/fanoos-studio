@@ -1,0 +1,6 @@
+frames 2760 expected 2760
+jumps [(26.57, 2.74), (31.13, 1.69)]
+still_for_2s_at []
+dark 53.3
+audio_match 0.99995
+length 48.5
