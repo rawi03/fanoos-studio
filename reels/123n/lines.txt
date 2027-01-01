@@ -1,0 +1,10 @@
+#const DUR = 28.6, CAPY = 1440;
+0-3 | وقال عليه الصلاة والسلام | He said, peace and blessings be upon him:
+4-9 | مَن غسّل في يوم الجمعة واغتسل | Whoever washes and bathes on Friday,
+10-11 | وبكّر وابتكر | sets out early, in good time,
+12-14 | ومشى ولم يركب | walks and does not ride,
+15-17 | ودنا من الإمام | sits close to the imam,
+18-19 | واستمع وأنصت | listens and stays silent,
+20-23 | كانت كلُّ خطوةٍ يخطوها | every step he takes
+24-25 | إلى المسجد | to the mosque
+26-29 | بعبادةِ سنة صيامِها وقيامِها | is like a year of worship, its fasting and its night prayer.
