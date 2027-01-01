@@ -1,0 +1,22 @@
+#const DUR = 39.6, CAPY = 1420;
+0-5 | لا تحكم على مستقبلك وإنت صغير | Do not judge your future while you are young.
+6-8 | فالأنبياء رعوا الغنم | The prophets herded sheep,
+9-11 | وبعدها قادوا الأمم | and after that they led nations.
+12-15 | صحيح نحن مو أنبياء | True, we are not prophets,
+16-19 | لكن رب العالمين يقول | but the Lord of the worlds says:
+20-24 | لَقَدْ كَانَ فِي قَصَصِهِمْ عِبْرَةٌ | "In their stories there is a lesson
+25-26 | لِّأُوْلِي الْأَلْبَٰبِ | for people of understanding."
+27-32 | شوف كيف رب العالمين يبدّل الأحوال | See how the Lord of the worlds changes things,
+33-38 | وكيف ممكن تكون بدايات الإنسان بسيطة | and how a person's beginnings can be simple,
+39-43 | لكن رب العالمين يكتب لها | yet the Lord of the worlds writes for them
+44-47 | مستقبل ما كان يتخيّله | a future he never imagined.
+48-50 | فلا تستصغر بدايتك | So do not belittle your beginning,
+51-55 | ولا تحكم على بقية عمرك | and do not judge the rest of your life
+56-61 | من المرحلة اللي إنت عايشها اليوم | by the stage you are living today,
+- | لأنك@24.1-24.52 ما@24.52-24.66 تدري@24.66-25.08 وش@25.08-25.52 رب@25.52-25.82 العالمين@25.82-26.28 مخبّي@26.28-26.6 لك@26.6-26.8 | for you do not know what He has kept for you
+69-71 | في الأيام الجاية | in the days to come.
+72-73 | ويقول الشاعر | And the poet says:
+74-78 | دعِ المقاديرَ تجري في أعنّتها | Let what is decreed run with its own reins,
+79-83 | ولا تبيتنّ إلا خاليَ البالِ | and never go to sleep but with an easy mind.
+84-88 | ما بين غمضةِ عينٍ وانتباهتِها | Between the closing of an eye and its opening
+89-94 | يغيّر الله من حالٍ إلى حالِ | Allah changes one state into another.
