@@ -1,0 +1,6 @@
+#const DUR = 12.6, CAPY = 1410;
+0-4 | لازم تتعوّد إنك تمشي لوحدك | You have to get used to walking alone.
+5-10 | جه حد معاك يبقى كويس هنتونّس | If someone joins you, good: company.
+11-14 | مجاش يبقى تروح لوحدك | If no one comes, you go alone.
+15-17 | تتعوّد تمشي لوحدك | Get used to walking alone
+18-20 | وتقضي الأمور وحدك | and handling things on your own.
