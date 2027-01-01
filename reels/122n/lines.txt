@@ -1,0 +1,19 @@
+#const DUR = 40.5, CAPY = 1410;
+0-1 | لا تصلّي؟ | You do not pray?
+2-3 | لا تصلّي؟ | You do not pray?
+4-6 | معقولة لا تصلّي؟ | Is that possible, you do not pray?
+7-9 | كيف لا تصلّي؟ | How can you not pray?
+10-14 | أصلًا آخرُ شيءٍ تُترك الصلاة | Prayer is the very last thing to leave.
+15-19 | أنا ما أدري كيف تستحمل | I do not know how you bear
+20-23 | هذه الحياة بلا صلاة | this life without prayer.
+24-26 | يعني سبحان الله | Glory be to Allah.
+27 | الصلاة | Prayer:
+28-33 | تأخذ من وقتك كم؟ خمس دقائق | how much of your time? Five minutes,
+34-35 | عشر دقائق | ten minutes.
+36-37 | خمس صلوات | Five prayers.
+38-41 | كم يعني؟ خمسون دقيقة | How much is that? Fifty minutes.
+42-43 | أخي الكريم | My dear brother,
+44-45 | خمسون دقيقة | fifty minutes
+46-48 | في اليوم الواحد | in a whole day.
+49-54 | وأكثر من ثلاثٍ وعشرين ساعة لك | More than twenty-three hours are yours,
+55-58 | فقط خمسون دقيقة لله | only fifty minutes for Allah.
