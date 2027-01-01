@@ -1,0 +1,22 @@
+#const DUR = 34.95, CAPY = 1410;
+0-4 | إن كانت تبرّجت وخرجت وتكلمت | If she uncovered, went out, spoke,
+5-8 | وفعلت بعض الذنوب الظاهرة | and did some open sins,
+9-13 | لا يحقُّ لك أن تقذفَها | you have no right to slander her,
+14-15 | وتتّهمَ عِرضَها | to accuse her honour,
+16-18 | وتدخلَ في شرفها | or go into her reputation
+19-22 | بسبب بعض ذنوبها الظاهرة | because of some open sins.
+23-25 | هي عصت، نعم | She did wrong, yes,
+26-28 | ستؤاخَذ على هذا | and she answers for it.
+29-34 | وينبغي للمسلم إذا رأى أختَه المسلمة | When a Muslim sees his sister in Islam
+35-36 | عصت، تبرّجت | do wrong, uncover,
+37-39 | فعلت شيئًا محرّمًا | do something forbidden,
+40-42 | أن يحزنَ عليها | he should feel sad for her,
+43-44 | يشفقَ عليها | feel mercy for her,
+45 | ينصحَها | advise her,
+46-48 | ويبيّنَ لها خطأها | and show her the mistake.
+49-52 | ليس يسبُّها ويشتمُها ويقذفُها | Not curse, insult and slander her
+53-55 | وكأنه عدوٌّ لها | as if he were her enemy.
+56-61 | للأسف هذا ظاهرٌ جدًّا في مجتمعاتنا | Sadly this is very common among us,
+62-65 | وكأن الرجالَ أعداءُ النساء | as if men are the enemies of women,
+66-71 | والعداوة، خلقنا الله لنكون أعداءً لبعض | as if Allah made us to be enemies.
+72-74 | وهذا غيرُ صحيح | And that is not right.
