@@ -1,0 +1,35 @@
+#const DUR = 83.9, CAPY = 1420;
+0-4 | وأولُ ما يلقاه فيه ضمّة | The first thing he meets in it is a squeeze.
+5-10 | يضمّه القبرُ ضمّةً يجد لها ألمًا | The grave presses him, and he feels it,
+11-15 | ضمّةً لا ينجو منها أحد | a squeeze that no one escapes,
+16-19 | حتى سعدُ بن معاذ | not even Sa'd ibn Mu'adh,
+20-24 | الذي اهتزّ لموته عرشُ الرحمن | at whose death the Throne of the Most Merciful shook.
+25-27 | لم ينجُ منها | He did not escape it.
+28-30 | لكنها ليست عذابًا | But it is not a punishment.
+31-37 | هي كالمرض الذي كان يصيبه في الدنيا | It is like the sickness that used to reach him in this life:
+38-43 | يتألّم منه فيمحو اللهُ به سيئاته | it hurts, and Allah wipes away his sins by it
+44-45 | ويرفع درجاته | and raises his rank.
+46-49 | رحمةٌ في صورة ألم | A mercy in the form of pain.
+50-52 | ثم تمرّ الضمّة | Then the squeeze passes,
+53-56 | ويسمع فوقه أصواتَ أهله | and above him he hears his family's voices.
+57-59 | يسمعهم يدعون له | He hears them praying for him,
+60-63 | يسألون الله أن يثبّته | asking Allah to keep him firm.
+64-67 | وهو يعلم أن ملكين | And he knows that two angels
+68-71 | سيأتيانه بعد قليلٍ ليسألا | will soon come to ask.
+72-75 | قلبُه مطمئنٌّ بما قدّم | His heart is at rest with what he sent ahead,
+76-79 | لكن في صدره رهبة | but there is awe in his chest,
+80-83 | كرهبة طالبٍ استعدّ جيدًا | like a student who prepared well
+84-87 | ووقف على باب الامتحان | and stands at the exam door.
+88-92 | فيتمنّى لو بقوا قربه قليلًا | So he wishes they would stay near him a little,
+93-98 | قدر ما تُنحر ناقةٌ ويُقسم لحمها | as long as it takes to slaughter a camel and share its meat,
+99-102 | ليأنس بهم ويجمع جوابه | to feel their company and gather his answer.
+103-104 | لكنهم ينصرفون | But they leave.
+105-109 | يسمع قرعَ نعالهم وهم يبتعدون | He hears their sandals as they walk away,
+110-112 | خطوةً بعد خطوة | step after step:
+113-115 | أبناؤه وإخوانه وأصحابه | his sons, his brothers, his friends.
+116-117 | ثم صمت | Then silence.
+118-120 | وفي هذا الصمت | And in this silence
+121-124 | يكون حاضرَ العقل تمامًا | his mind is fully present,
+125-130 | كما كان في أحسن أيام حياته | as it was in the best days of his life.
+131-134 | لا نائمٌ ولا حالم | Not asleep, not dreaming.
+135-138 | عقلُه معه وجوابُه معه | His mind is with him, and his answer is with him.
