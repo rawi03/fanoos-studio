@@ -74,7 +74,7 @@ function road(x, t, zc, q) { const F = q.F, W2 = q.w || 5.2, P = (X, Y, z) => [5
   x.fillStyle = vgrad(x, q.hy - 20, 2300, [[0, `rgb(${q.fog})`], [.1, `rgb(${mixc(q.fog, q.gr, .55)})`], [.4, `rgb(${q.gr})`], [1, '#02040c']]); x.fillRect(-500, q.hy - 2, 2100, 1800);
   // pavements
   [-1, 1].forEach(s => { const a = P(s * 3.9, .16, N), b = P(s * 3.9, .16, 60), c = P(s * W2, .16, 60), d = P(s * W2 * 1.1, .16, N); x.fillStyle = vgrad(x, q.hy, 1900, [[0, `rgb(${q.fog})`], [1, `rgb(${mixc(q.gr, (q.pav || [60, 76, 120]), .35)})`]]); poly(x, [a, b, c, d]); x.fill(); LN(x, ED(.22), 3, [a, b]); });
-  for (let i = 0; i < 14; i++) { const z = i * 3.2 + 2 - (zc % 3.2); if (z < N) continue; const a = P(-.07, 0, z), b = P(.07, 0, z), c = P(.07, 0, z + 1.5), d = P(-.07, 0, z + 1.5); PG(x, ED(.13), [a, b, c, d]); }
+  for (let i = 0; i < 14; i++) { const z2 = i * 3.2 + 3.5 - (zc % 3.2), z = Math.max(.6, z2 - 1.5); if (z2 <= .62) continue; const a = P(-.07, 0, z), b = P(.07, 0, z), c = P(.07, 0, z2), d = P(-.07, 0, z2); PG(x, ED(.13), [a, b, c, d]); }
   for (let i = q.n - 1; i >= 0; i--) [-1, 1].forEach(s => { const sd = q.seed + i * 17 + (s > 0 ? 7 : 0), L = 8, z0 = i * L - 5 - zc + (s > 0 ? 2 : 0), z1 = z0 + L - .5, h = 13 + 17 * hsh(sd); if (z1 < N) return; const za = Math.max(N, z0);
     if (z0 > N) { const a = P(s * W2, h, z0), b = P(s * (W2 + 9), 0, z0); x.fillStyle = fg(q.wall[0], z0); x.fillRect(Math.min(a[0], b[0]), a[1], Math.abs(b[0] - a[0]), b[1] - a[1]); }
     const A = P(s * W2, h, za), B = P(s * W2, h, z1), C = P(s * W2, 0, z1), D = P(s * W2, 0, za); x.fillStyle = vgradX(x, A[0], B[0], [fg(q.wall[1], za), fg(q.wall[1], z1)]); poly(x, [A, B, C, D]); x.fill(); LN(x, ED(.25), 3, [A, B]);
