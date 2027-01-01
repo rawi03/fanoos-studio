@@ -1,0 +1,14 @@
+#const DUR = 29.5, CAPY = 1450;
+0-2 | والآن بعضُ الناس | These days some people
+3-5 | يحبّ يتكلّم إنجليزي | love to speak English,
+6-8 | يحبّ يتكلّم فرنسي | love to speak French,
+9-10 | ويفتخر بذلك | and are proud of it
+11-12 | ويتبجّح بذلك | and boast about it.
+13-18 | لا مانع أن تتعلّم اللغة الأجنبية | Nothing wrong with learning a foreign language.
+19-23 | النبي صلى الله عليه وسلم | The Prophet, peace be upon him,
+24-30 | أمر زيد بن ثابت أن يتعلّم العبرية | told Zayd ibn Thabit to learn Hebrew
+31-35 | حتى يقرأ الكتب وغير ذلك | to read the letters, and more.
+36-40 | لكن نستغني عن لغتنا الأم؟ | But to abandon our mother tongue,
+41-43 | عن لغة القرآن؟ | the language of the Quran,
+44-46 | عن أشرف لغة؟ | the noblest language?
+47-49 | هذا من الجهل | That is ignorance.
