@@ -1,0 +1,14 @@
+#const DUR = 22.3, CAPY = 1420;
+0-2 | الصبرَ يا الله | Patience, O Allah.
+3-7 | الصبر الصبر الصبر الصبر الصبر | Patience, patience, patience.
+8-11 | الصبر دواءٌ لكل مصيبة | Patience is a medicine for every calamity
+12-13 | ولكل بلاء | and for every trial.
+14-17 | الصبر يقلّم أظافيرَ الخطوب | Patience trims the claws of hardship.
+18-20 | الصبر طمأنينةٌ وسكينة | Patience is calm and peace.
+21-24 | والله الحياة كلها صبر | By Allah, all of life is patience.
+25-28 | الحياة؟ بل سمِّها الصبر | Life? Call it patience instead.
+29-32 | في كل مراحل حياتك | In every stage of your life
+33-36 | أنت تحتاج أن تصبر | you need to be patient.
+37-39 | اصبروا مهما تألّمتم | Be patient, however much you hurt,
+40-42 | فالصبر مفتاح الفرج | for patience is the key to relief.
+43 | ستُفرج | Relief will come.
