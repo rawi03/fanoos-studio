@@ -1,0 +1,23 @@
+#const DUR = 46.6, CAPY = 1410;
+0-4 | لا تصاحبْ غنيًّا تستعزُّ به | Do not befriend the rich to borrow their glory.
+5-9 | وكن عفيفًا وعظّمْ حرمةَ الدين | Be dignified, and honour your faith.
+10-14 | واسترزقِ اللهَ مما في خزائنه | Ask Allah to provide from what He owns,
+15-19 | فإن رزقَك بين الكاف والنون | for your provision is between "Be" and "it is".
+20-25 | لا يقدرُ العبدُ أن يعطيك خردلة | No one can give you even a mustard seed
+26-31 | إلا بإذنِ الذي سوّاك من طين | except by leave of the One who made you from clay.
+32-36 | فاستغنِ بالله عن دنيا الملوك | So with Allah, need nothing of the kings' world,
+37-42 | كما استغنى الملوكُ بدنياهم عن الدين | as kings, with their world, felt no need of faith.
+43-46 | لو صاحبتَ أغنى الناس | If you befriend the richest man alive
+47-52 | وأراد الله عز وجل أن يُفقرك | and Allah wills you to be poor,
+53-55 | أفقرك ويُفقره كذلك | He makes you poor, and him as well.
+56-60 | ولو استعززتَ بالله واستغنيتَ بالله | But seek honour and enough in Allah,
+61-62 | أغناك الله | and Allah enriches you.
+63-68 | فالقضية عندي الآن أن تستغنيَ بالله | So the point is: find your enough in Allah,
+69-71 | وتتوكلَ على الله | rely on Allah,
+72-75 | وتُحسنَ الظنَّ في الله | think well of Allah,
+76-77 | وتبذلَ وتسعى | and put in the work.
+78-83 | والله يفتحُ الله عز وجل لك | By Allah, He will open for you
+84-88 | ما لم تكن تتخيلُ أبدًا | what you never imagined.
+89-93 | لكن تُحسنُ الظنَّ في الله | But think well of Allah,
+94 | وتسترزقُه | ask Him for provision,
+95-98 | ولا تنظرُ إلى الخلق | and do not look to people.
