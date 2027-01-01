@@ -1,0 +1,18 @@
+#const DUR = 36, CAPY = 1450;
+0-4 | من أرقى صفات عزّة النفس | One of the finest marks of self-respect
+5-7 | الصمت في اللحظة | is silence in the moment
+8-12 | اللي الكل كان ينتظر منك | when everyone expected you
+13-15 | أنك تنفجر فيها | to explode
+16-21 | من شدة الغضب اللي كان فيك | from the anger inside you.
+22-25 | ولذلك ليس الشديد بالصُّرَعة | So the strong one is not the wrestler;
+26-32 | إنما الشديد الذي يملك نفسه عند الغضب | the strong one controls himself in anger.
+33-36 | هذا هو الشديد فعلًا | That is the truly strong one,
+37-41 | واللي عنده عزّة نفس حقيقية | the one with real self-respect.
+42-47 | واسمع معايا هذي الأبيات العميقة جدًّا | Now hear these deep lines,
+48-50 | اللي قالها الشافعي | said by al-Shafi'i:
+51-54 | قالوا سكتَّ وقد خوصمتَ | They said: you were attacked and stayed silent.
+55-61 | قلتُ لهم: إنّ الجدالَ لبابِ الشرِّ مفتاحُ | I said: arguing is a key to the door of harm.
+62-67 | والصمتُ عن جاهلٍ أو أحمقٍ شرفٌ | Silence before a fool is honour,
+68-72 | وفيه أيضًا لصون العِرض إصلاحُ | and it guards a person's good name.
+73-78 | أما ترى الأُسْدَ تُخشى وهي صامتةٌ | Do you not see lions feared while silent,
+79-83 | والكلبُ يُرمى لعمري وهو نبّاحُ | while the barking dog is pelted?
