@@ -1,0 +1,18 @@
+#const DUR = 44.9, CAPY = 1410;
+0-2 | إذا وقع فارفع | If he falls, lift him.
+3-5 | وإذا احتاج فساعد | If he is in need, help him.
+6-8 | وإذا ضعُف فأسنِد | If he weakens, hold him up.
+9-13 | الإخوانُ على نوائبِ الدهر أعوان | Brothers are your help when life turns hard.
+14-17 | يُستظلُّ بهم ويُعتمدُ عليهم | You shelter in them and lean on them.
+18-20 | أوثقُ من يُستوثَق | The surest one to trust,
+21-23 | وأودعُ من يُستودَع | the safest one to confide in.
+24-29 | أخوك عضيدٌ لا يلينُ ولا يتراخى | Your brother is a strong arm that never slackens,
+30-33 | ولا يُدبرُ ولا يتخلّى | never turns away, never lets go.
+34-36 | هو مكانُ السرّ | He is where the secret stays.
+39-40 | أخاك أخاك | Your brother, your brother!
+41-42 | ينشرُ الحسنات | He spreads the good he sees.
+45-47 | إذا خدمتَه صانك | Serve him and he protects you.
+48-50 | وإذا صحبتَه زانك | Walk with him and he honours you.
+51-54 | أُنسُ الخاطر وسلوةُ القلب | Company for the mind, comfort for the heart,
+55-56 | وقرّةُ العين | and joy to the eye.
+57-61 | وهو عصاك التي تتوكأُ عليها | He is the staff you lean on.
