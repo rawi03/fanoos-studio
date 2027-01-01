@@ -24,15 +24,15 @@ How it works: nothing here is scheduled and nothing goes out without Rawi's yes.
 ## Finished and never posted, to pull from when the list above runs low (50)
 | No. | Title |
 |---|---|
-| [001](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/001) |  |
+| [001](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/001) | «ولولا أن ثبتناك»، من يثبتك حين تميل؟ |
 | [002n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/quran/002n) | ما لكم؟ |
-| [004](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/004) |  |
-| [006](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/006) |  |
+| [004](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/004) | اصبر لحكم ربك، واسمع هذه الكلمات |
+| [006](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/006) | دعاء خفي في آخر العمر |
 | [011n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/011n) | متى فتحت المصحف؟ |
-| [018](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/018) |  |
+| [018](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/018) | «نبئ عبادي أني أنا الغفور الرحيم» |
 | [021n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/021n) | من يمسك قلبك؟ |
-| [026](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/026) |  |
-| [028](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/028) |  |
+| [026](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/026) | حين يضيق صدرك، استمع إلى هذه الآيات |
+| [028](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/028) | «وفي السماء رزقكم»، اسمعها بقلبك |
 | [030n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/030n) | أنت صابر أم تشكي؟ |
 | [031n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/031n) | لا تستصغر بدايتك |
 | [034n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/034n) | تبغاها ووضعك صعب؟ |
@@ -44,9 +44,9 @@ How it works: nothing here is scheduled and nothing goes out without Rawi's yes.
 | [050n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/050n) | أبكي عند بابك |
 | [052n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/052n) | أخوك عصاك |
 | [057n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/057n) | أيها أعظم أجرا؟ |
-| [058](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/058) |  |
+| [058](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/058) | فوق الغيم والليل ساكن: من الذي رفع هذا كله؟ |
 | [063n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/quran/063n) | لا تزغ قلوبنا |
-| [065](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/065) |  |
+| [065](https://github.com/rawi03/fanoos-studio/tree/videos/quran/no-animation/065) | هل جربت أن تعدّ نعم الله عليك؟ |
 | [073n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/quran/073n) | من ولي ولا شفيع |
 | [076n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/076n) | ولا تنسوا الفضل بينكم |
 | [077n](https://github.com/rawi03/fanoos-studio/tree/videos/new-theme/not-quran/077n) | أين الدليل؟ |
