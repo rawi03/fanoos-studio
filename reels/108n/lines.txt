@@ -1,0 +1,85 @@
+#const DUR = 172.6, CAPY = 1410;
+0-5 | في آيةٍ مفزعة يقول المولى فيها | In a frightening verse, our Lord says:
+6-10 | لِيَحْمِلُواْ أَوْزَارَهُمْ كَامِلَةً يَوْمَ الْقِيَٰمَةِ | they bear their own burdens in full, on that Day,
+11-14 | وَمِنْ أَوْزَارِ الَّذِينَ يُضِلُّونَهُم | and some of the burdens of those they mislead.
+15-17 | وفي موضعٍ آخر | And in another place:
+18-19 | وَلَيَحْمِلُنَّ أَثْقَالَهُمْ | They will surely carry their own burdens
+20-22 | وَأَثْقَالًا مَّعَ أَثْقَالِهِمْ | and other burdens along with theirs.
+23-27 | ما قام به هذا الشخص | What this person did,
+28-30 | الذي تأثّر بكلامك | the one moved by your words,
+31-35 | ستتفاجأ به موجودًا في صحيفتك | you will be shocked to find in your own record.
+36-41 | ماذا لو قام بإعادة نشر الفكرة | What if he reposted the idea
+42-45 | وتأثّر أناسٌ آخرون بها | and other people were moved by it?
+46-51 | حين يقف الإنسان في اليوم الآخر | When a person stands, on the Last Day,
+52-54 | لحظةَ تسليم الصحائف | at the moment the records are given,
+55-57 | وللاطّلاع على محتوياتها | to see what they hold,
+58-62 | فإنه ربما لن يتفاجأ كثيرًا | he may not be so surprised
+63-68 | من خطايا نفّذها فعلًا وقام بها | by the sins he really did:
+69-72 | فقد علم مسبقًا بأنه | he already knew
+73-75 | سيراها في صحيفته | he would see them there.
+76-78 | ولكن المفاجأة المذهلة | But the stunning surprise
+79-83 | أن يجد الإنسان في صحيفته | is to find in his record
+84-87 | خطايا لم يفعلها هو | sins he never did himself.
+88-92 | ربما يجد الإنسان في صحيفته | He may find there
+93-95 | خطايا لعشرات الأشخاص | the sins of dozens of people,
+96-97 | ربما لمئات | perhaps of hundreds,
+98-101 | بل ربما لملايين الأشخاص | or even of millions,
+102-106 | وكلها محسوبةٌ في صحيفة سيئاته | all counted among his bad deeds,
+107-109 | وسيحاسبه الله عليها | and Allah will hold him to account for them.
+110-116 | عندما تنشر عن أحدهم وتتحدث عنه بسوء | When you post about someone and speak ill of him,
+117-120 | أو تروي قصةً ملفّقة | or tell a made-up story
+121-125 | دون أن تتحقق من صحتها | without checking that it is true,
+126-129 | وتنتشر القصة بين الناس | and the story spreads among people,
+130-134 | فإنك قد تتحمل وزرَ كلِّ | you may carry the burden of everyone
+135-140 | من ساهم في نشرها أو صدّقها | who helped spread it or believed it.
+- | عندما@66.2-66.9 تنشر@66.9-67.2 أغنية@67.2-67.5 تتضمّن@67.5-68.0 رسائل@68.0-68.4 مخلّة@68.4-68.9 | When you post a song with indecent messages,
+147-150 | أو تروّج لمشهدٍ فاسد | or promote a corrupt scene
+151-154 | على وسائل التواصل الاجتماعي | on social media,
+155-161 | هل تضمن أن لا يُضاف إلى أثقالك | can you be sure it will not be added to your burdens,
+162-163 | يومَ القيامة | on the Day of Resurrection,
+164-169 | وزرُ كلِّ شخصٍ تأثّر بما شاركت | the burden of each one moved by what you shared:
+170-174 | سمع أو شاهد أو قلّد | who heard, or watched, or copied,
+175-178 | أُثيرت غريزتُه فارتكب الحرام | was stirred, and fell into the forbidden?
+179-182 | عندما تلمز شخصًا ملتزمًا | When you mock a practising person,
+183-187 | أو تسخر من قيمةٍ إسلامية | or ridicule an Islamic value
+188-189 | أمام الآخرين | in front of others,
+190-195 | فأنت لا تعبّر عن رأيك فحسب | you are not just giving your opinion:
+196-201 | بل تُضعف عزيمةَ الآخرين وتؤثّر فيهم | you weaken the resolve of others.
+202-206 | وكلُّ من يبتعد عن الخير | Everyone who moves away from good,
+207-211 | أو يتردّد في التمسّك بدينه | or hesitates to hold on to his religion
+212-213 | بسبب سخرية | because of mockery:
+214-217 | وزرُه هذا في ميزانك | that burden is on your side.
+218-221 | والفتنة الأعظم والأشدُّ وقعًا | And the greatest, heaviest trial
+222-226 | تكمن في إضلال الطغاة لأتباعهم | is tyrants misleading their followers,
+227-228 | بتزيين الباطل | by decorating falsehood
+229-232 | وإلباس الفساد لباسَ الصلاح | and dressing corruption as good.
+233-234 | فيتحمّلون وزرَهم | So they carry their own burden
+235-239 | وأوزارَ من أضلّوهم يومَ القيامة | and the burdens of those they misled.
+240-244 | الإنسان إذا جلس مع نفسه | When a person sits alone with himself
+245-247 | وأخذ يتذكّر خطاياه | and begins to recall his sins,
+248-254 | أدرك أنها كافيةٌ أن توبق مستقبله الأخروي | he sees they are enough to ruin his hereafter.
+255-260 | فكيف إذا انضمّ إلى ذلك أن | So what if, on top of that,
+261-263 | يحمل فوق ظهره | he carries on his back
+264-268 | معاصيَ أشخاصٍ آخرين لا يعرفهم | the sins of people he does not know?
+269-271 | الغبنُ كلُّ الغبن | The greatest loss of all
+272-277 | أن يرى المرءُ نفسَه يومَ القيامة | is to see oneself, on that Day,
+278-280 | يصطلي بنار جهنم | suffering in Hell
+281-283 | لا لمعصيةٍ فعلها | not for a sin he did,
+284-287 | وإنما لمعصيةٍ فعلها غيرُه | but for one that others did.
+288-293 | مجرد كلمةٍ متهوّرة استحسنها المرءُ بذوقه | Just a reckless word he found amusing,
+294-297 | وغفل عن تبعاتها المفتوحة | forgetting its open-ended consequences.
+298-303 | إذا كان الأمر بمثل هذه الخطورة | If the matter is this serious,
+304-306 | فكيف غفلنا عنه | how did we overlook it?
+307-311 | خطاياك ليست وحدها في الميزان | Your own sins are not alone in the balance,
+312-315 | بل كلُّ أثرٍ تتركه | but every trace you leave
+316-318 | في حياة الآخرين | in the lives of others.
+319-322 | وَنَكْتُبُ مَا قَدَّمُواْ وَءَاثَٰرَهُمْ | We record what they sent ahead and what they left behind.
+323-327 | لذلك قبل أن تشارك شيئًا | So before you share anything,
+328-330 | تذكّر قولَ الله | remember the words of Allah:
+331-332 | وَلَيَحْمِلُنَّ أَثْقَالَهُمْ | They will surely carry their own burdens
+333-335 | وَأَثْقَالًا مَّعَ أَثْقَالِهِمْ | and other burdens along with theirs.
+336-338 | والتزم قولَ الله | And hold to the words of Allah:
+- | يَٰأَيُّهَا@164.3-165.8 الَّذِينَ@165.8-166.2 ءَامَنُواْ@166.2-166.8 | O you who believe,
+- | اتَّقُواْ@166.8-167.7 اللَّهَ@167.7-167.9 | be mindful of Allah
+345-347 | وَقُولُواْ قَوْلًا سَدِيدًا | and speak words that are right.
+348-349 | سلامٌ عليكم | Peace be upon you.
