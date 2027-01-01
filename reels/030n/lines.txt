@@ -1,0 +1,19 @@
+#const DUR = 28.6, CAPY = 1420;
+0-4 | شنو الفرق بين الصبر العادي | What is the difference between ordinary patience
+5-7 | والصبر الجميل؟ قولّي | and beautiful patience? Tell me.
+- | يعني@2.95-3.2 في@3.2-3.28 القرآن@3.28-3.6 ذُكرت@3.6-4.12 | It is mentioned in the Quran:
+12-13 | فَصَبْرٌ جَمِيلٌ | "So, beautiful patience,
+- | وَاللَّهُ@5.35-5.78 الْمُسْتَعَانُ@5.78-6.36 عَلَىٰ@6.36-6.44 مَا@6.44-6.6 تَصِفُونَ@6.6-7.02 | and Allah is my help against what you describe."
+- | الصبر@7.25-7.82 الجميل@7.82-8.22 هو@8.22-8.34 الصبر@8.34-8.84 | Beautiful patience is the patience
+23-26 | اللي تصبر بدون شكوى | you keep without complaining.
+- | لا@11.35-11.55 تقولّي@11.55-11.8 أنا@11.8-11.9 صابر@11.9-12.26 | Do not tell me "I am patient"
+31-34 | وإنت تشكي لفلان وعلّان | while you complain to this one and that one,
+- | وعلى@14.75-15.2 طول@15.2-15.44 نفسيتك@15.44-15.96 | and your mood, all the time,
+38-39 | وأخلاقك قافلة | and your manners, are shut.
+- | هذا@17.6-17.85 مو@17.85-18.16 الصبر@18.16-18.68 | That is not the patience
+43-46 | اللي رب العالمين أراد | the Lord of the worlds wanted.
+- | الصبر@20.4-20.74 الجميل@20.74-21.16 هو@21.16-21.28 الصبر@21.28-21.68 | Beautiful patience is the patience
+51-57 | اللي ما فيه شكوى ما فيه تذمّر | with no complaint and no grumbling.
+- | هذا@24.0-24.5 سبحان@24.7-25.12 الله@25.12-25.26 | This one, glory be to Allah,
+61-63 | أجره أعظم وأكبر | its reward is greater and bigger
+64-66 | من الصبر العادي | than that of ordinary patience.
