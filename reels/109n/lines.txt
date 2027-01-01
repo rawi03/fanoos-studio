@@ -1,0 +1,71 @@
+#const DUR = 140.2, CAPY = 1410;
+0-4 | ألفُ دينارٍ رماها في البحر | He threw a thousand dinars into the sea
+5-7 | عشان يسدّ دينه | to pay back his debt,
+8-10 | وصاحبُ الدين لقاها | and the lender found them
+11-16 | في مكانٍ ما يخطر على بالك | in a place you would never guess.
+17-23 | قصةٌ حكاها النبيُّ صلى الله عليه وسلم | A story told by the Prophet, peace be upon him,
+24-27 | وآخرُها أعجبُ من أوّلها | and its end is stranger than its start.
+28-31 | رجلٌ من بني إسرائيل | A man from the Children of Israel
+32-38 | طلب من رجلٍ ثاني يسلّفه ألفَ دينار | asked another to lend him a thousand dinars.
+39-42 | قال له صاحبُ المال | The lender said to him:
+43-45 | ائتني بالشهداءِ أُشهِدُهم | Bring me witnesses.
+46-49 | قال كفى بالله شهيدًا | He said: Allah is enough as a witness.
+50-52 | قال فأتِني بالكفيل | He said: Then bring me a guarantor.
+53-56 | قال كفى بالله كفيلًا | He said: Allah is enough as a guarantor.
+57-62 | ألفُ دينارٍ بلا شاهدٍ ولا كفيل | A thousand dinars, no witness, no guarantor.
+63-66 | وصاحبُ المال قال صدقت | And the lender said: You have spoken the truth.
+67-70 | وعطاه إيّاها لموعدٍ محدّد | He gave it to him until a set date.
+71-75 | سافر في البحر وقضى حاجته | He sailed away and did his business,
+76-77 | وقرُب الموعد | and the date came near.
+78-83 | دوّر على مركبٍ يرجع في وقته | He looked for a boat to return in time
+84-85 | ما لقى | and found none.
+86-90 | غيره كان بيقول أنا معذور | Anyone else would say: I have an excuse.
+91-96 | بس هو ما نسي وش قال | But he did not forget what he had said.
+97-99 | أخذ خشبةً ونقرها | He took a log and hollowed it out,
+100-105 | حطّ فيها الألفَ دينار وورقةً لصاحبه | put in the thousand dinars and a letter,
+106 | وسدّها | and sealed it.
+107-110 | وجابها للبحر ودعا ربّه | He brought it to the sea and prayed to his Lord,
+111-113 | وذكر أن صاحبه | saying that his friend
+114-117 | رضي بالله شاهدًا وكفيلًا | had accepted Allah as witness and guarantor.
+118-119 | ثم قال | Then he said:
+120-124 | وإني جهدتُ أن أجد مركبًا | I tried hard to find a boat
+125-128 | أبعثُ إليه الذي له | to send him what is his,
+129-130 | فلم أقدر | but I could not,
+131-132 | وإني أستودِعُكَها | so I leave it in Your care.
+133-135 | ورماها في البحر | And he threw it into the sea.
+136-138 | هنا ناسٌ كثير | Here, many people
+139-141 | يحسبون القصة خلصت | think the story is over,
+142-147 | بس اللي سوّاه بعدها هو السرّ | but what he did next is the secret.
+148-150 | ما رجع ينام | He did not go home to sleep.
+151-157 | ظلّ يدوّر على مركب عشان يروح بنفسه | He kept looking for a boat to go himself.
+158-160 | وفي البلد الثاني | And in the other land,
+161-165 | صاحبُ المال طلع للبحر يطالع | the lender went out to look at the sea:
+166-170 | يمكن يجي مركبٌ فيه ماله | maybe a boat would come with his money.
+171-172 | وإذا بخشبة | And there was a log.
+173-175 | أخذها حطبًا لأهله | He took it as firewood for his family,
+176-180 | ولمّا نشرها لقى ماله والورقة | and when he sawed it, he found his money and the letter.
+181-183 | وبعدها وصل صاحبُنا | Later our man arrived
+184-187 | ومعه ألفُ دينارٍ ثانية | with another thousand dinars.
+188-192 | وقال والله ما زلتُ جاهدًا | He said: By Allah, I kept on trying
+193-197 | في طلب مركبٍ لآتيَك بمالك | to find a boat to bring you your money,
+198-204 | فما وجدتُ مركبًا قبل الذي أتيتُ فيه | but I found none before the one I came on.
+205-207 | قال صاحبُ المال | The lender said:
+208-212 | هل كنتَ بعثتَ إليَّ بشيء؟ | Had you sent me anything?
+213-218 | قال أُخبرك أني لم أجد مركبًا | He said: I am telling you, I found no boat
+219-222 | قبل الذي جئتُ فيه | before the one I came on.
+223-226 | ما جاب طاري الخشبة | He never mentioned the log.
+227-229 | ما حسبها سدادًا | He did not count it as payment.
+230-232 | قال صاحبُ المال | The lender said:
+233-237 | فإن الله قد أدّى عنك | Allah has delivered for you
+238-241 | الذي بعثتَ في الخشبة | what you sent in the log,
+242-245 | فانصرِفْ بالألفِ الدينار راشدًا | so go back with your thousand dinars, rightly guided.
+246-250 | خشبةٌ بلا شراعٍ ولا ربّان | A log with no sail and no captain,
+251-255 | بس كانت وديعةً عند الله | but it was left in the care of Allah.
+256-260 | وأنت إذا سوّيت اللي عليك | And you, once you have done your part
+261-263 | وما لقيت مركب | and still found no boat,
+264-265 | استودِعها الله | leave it in the care of Allah.
+266-271 | ومن يتّقِ اللهَ يجعل له مخرجًا | Whoever is mindful of Allah, He makes a way out for him
+272-276 | ويرزقه من حيث لا يحتسب | and provides for him from where he does not expect.
+277-280 | ومن يتوكّل على الله | And whoever relies on Allah,
+281-282 | فهو حسبه | He is enough for him.
+283-284 | أرسلها لأحد شايل@138.02-138.36 همّ@138.36-138.58 الدين@138.58-138.92 | Send it to someone carrying the weight of a debt.
