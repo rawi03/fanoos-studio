@@ -18,8 +18,9 @@ How it works: nothing here is scheduled and nothing goes out without Rawi's yes.
 | 8 | [153](https://github.com/rawi03/fanoos-studio/tree/videos/backlog/153) | آل عمران ١٥٢، النسخة الحديثة | 46 s | Same ayah posted 31 Dec as 152 (Facebook, Instagram trial) | From 21 Jan | Claude |
 | 9 | [037n](https://github.com/rawi03/fanoos-studio/tree/videos/backlog/037n) | بغير علم | 13 s | Old version posted 30 Dec (Facebook, Instagram trial only) | From 20 Jan | Claude |
 | 10 | [051n](https://github.com/rawi03/fanoos-studio/tree/videos/backlog/051n) | رب ارجعون | 34 s | Old version posted 30 Dec (both pages) | From 20 Jan | Rawi |
-| 11 | [sakhra](https://github.com/rawi03/fanoos-studio/tree/videos/backlog/sakhra) | لا حول ولا قوة إلا بالله | | No | Facebook only | Rawi |
-| 12 | [matar](https://github.com/rawi03/fanoos-studio/tree/videos/backlog/matar) | أستغفر الله وأتوب إليه | | No | Facebook only | Rawi |
+| 11 | [035n](https://github.com/rawi03/fanoos-studio/tree/videos/backlog/035n) | يا حسرتى (one-way ticket, last stop is the grave) | 54 s | Old version posted 31 Dec (both pages) | From 21 Jan | Rawi |
+| 12 | [sakhra](https://github.com/rawi03/fanoos-studio/tree/videos/backlog/sakhra) | لا حول ولا قوة إلا بالله | | No | Facebook only | Rawi |
+| 13 | [matar](https://github.com/rawi03/fanoos-studio/tree/videos/backlog/matar) | أستغفر الله وأتوب إليه | | No | Facebook only | Rawi |
 
 ## Finished and never posted, to pull from when the list above runs low (50)
 | No. | Title |
